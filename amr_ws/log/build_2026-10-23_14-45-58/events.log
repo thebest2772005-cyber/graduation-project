@@ -1,0 +1,81 @@
+[0.000000] (-) TimerEvent: {}
+[0.000237] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.000656] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.001059] (lab_bot) JobQueued: {'identifier': 'lab_bot', 'dependencies': OrderedDict()}
+[0.001359] (lab_bot) JobStarted: {'identifier': 'lab_bot'}
+[0.017420] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'cmake'}
+[0.018946] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'build'}
+[0.020170] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/lab_bot', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098145] (lab_bot) CommandEnded: {'returncode': 0}
+[0.099206] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'install'}
+[0.099914] (-) TimerEvent: {}
+[0.116064] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/lab_bot'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.132738] (lab_bot) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.133331] (lab_bot) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.134359] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/Lidar.launch.py\n'}
+[0.134529] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-310.pyc\n'}
+[0.134754] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-312.pyc\n'}
+[0.135027] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/mapping.launch.cpython-312.pyc\n'}
+[0.135120] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/nav_rl.launch.cpython-310.pyc\n'}
+[0.135471] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/odom_publisher.cpython-310.pyc\n'}
+[0.135565] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/sim.launch.cpython-310.pyc\n'}
+[0.135772] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/bringup.launch.py\n'}
+[0.136072] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/cmd_vel_sender.launch.py\n'}
+[0.136365] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/depth_camera.launch.py\n'}
+[0.136706] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/mapping.launch.py\n'}
+[0.136824] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/nav_rl.launch.py\n'}
+[0.136909] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_publisher.py\n'}
+[0.137127] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_receive.py\n'}
+[0.137221] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/sim.launch.py\n'}
+[0.137290] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam.launch.py\n'}
+[0.137355] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam_rl.launch.py\n'}
+[0.137704] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/test_astra_mini.launch.py\n'}
+[0.139556] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params BK1.yaml\n'}
+[0.139815] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params.yaml\n'}
+[0.139895] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/rplidar.yaml\n'}
+[0.139963] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_localization_params.yaml\n'}
+[0.140029] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_params_rl.yaml\n'}
+[0.140410] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_rl_params.yaml\n'}
+[0.140629] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_toolbox.yaml\n'}
+[0.140982] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.pgm\n'}
+[0.141077] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.yaml\n'}
+[0.141150] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.pgm\n'}
+[0.141218] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.yaml\n'}
+[0.141523] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/base.urdf.xacro\n'}
+[0.141706] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/gazebo.urdf.xacro\n'}
+[0.141784] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/lab_robot.urdf.xacro\n'}
+[0.141849] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/macros.urdf.xacro\n'}
+[0.142022] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/materials.urdf.xacro\n'}
+[0.142120] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/properties.urdf.xacro\n'}
+[0.142191] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/sensors.urdf.xacro\n'}
+[0.142255] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/wheels.urdf.xacro\n'}
+[0.142318] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/emty.world\n'}
+[0.142381] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office.world\n'}
+[0.142457] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office_official.world\n'}
+[0.142520] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/simulation_map.world\n'}
+[0.142584] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/rviz/check_depth.rviz\n'}
+[0.143055] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/rviz/robot.rviz\n'}
+[0.143136] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/odom_receiver.py\n'}
+[0.143202] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/cmd_vel_sender.py\n'}
+[0.143266] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/scan_filter.py\n'}
+[0.143433] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/sync_params.py\n'}
+[0.143591] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/test_depth_cam.py\n'}
+[0.143691] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/package_run_dependencies/lab_bot\n'}
+[0.143765] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/parent_prefix_path/lab_bot\n'}
+[0.143925] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.sh\n'}
+[0.144020] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.dsv\n'}
+[0.144172] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.sh\n'}
+[0.144335] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.dsv\n'}
+[0.144492] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.bash\n'}
+[0.144744] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.sh\n'}
+[0.144951] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.zsh\n'}
+[0.145107] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.dsv\n'}
+[0.145742] (lab_bot) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/package.dsv\n'}
+[0.162723] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/packages/lab_bot\n'}
+[0.163167] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig.cmake\n'}
+[0.163271] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig-version.cmake\n'}
+[0.163358] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/package.xml\n'}
+[0.166208] (lab_bot) CommandEnded: {'returncode': 0}
+[0.200163] (-) TimerEvent: {}
+[0.210034] (lab_bot) JobEnded: {'identifier': 'lab_bot', 'rc': 0}
+[0.211107] (-) EventReactorShutdown: {}

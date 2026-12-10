@@ -38,51 +38,50 @@ class LaserScanFilter180(Node):
         filtered_msg.range_min = msg.range_min
         filtered_msg.range_max = msg.range_max
         filtered_msg.angle_increment = msg.angle_increment
+        filtered_msg.angle_min = msg.angle_min
+        filtered_msg.angle_max = msg.angle_max
+
+        ranges = list(msg.ranges)
+        intensities = list(msg.intensities) if msg.intensities else []
 
         quarter = total_pts // 4
         half = total_pts // 2
 
-        # Cắt đúng 180 độ theo hướng đã chọn
+        # Thay vì cắt ngắn mảng (làm lệch kích thước và góc khiến SLAM Toolbox drop scan),
+        # ta giữ nguyên toàn bộ mảng và gán góc bị che thành vô cực (inf)
         if self.DIRECTION == 'FRONT':
-            # Nửa trên: từ -90° đến +90° (nửa mảng ở giữa)
-            start_idx = quarter
-            end_idx = quarter + half
-            filtered_msg.ranges = list(msg.ranges[start_idx:end_idx])
-            filtered_msg.intensities = list(msg.intensities[start_idx:end_idx]) if msg.intensities else []
-            filtered_msg.angle_min = -math.pi / 2.0
-            filtered_msg.angle_max = math.pi / 2.0
+            # Giữ nửa trước, gán nửa sau thành inf
+            for i in range(0, quarter):
+                ranges[i] = float('inf')
+                if intensities: intensities[i] = 0.0
+            for i in range(quarter + half, total_pts):
+                ranges[i] = float('inf')
+                if intensities: intensities[i] = 0.0
 
         elif self.DIRECTION == 'REAR':
-            # Nửa dưới: từ +90° đến +270° (ghép 2 đầu mảng)
-            filtered_msg.ranges = list(msg.ranges[quarter + half:]) + list(msg.ranges[:quarter])
-            if msg.intensities:
-                filtered_msg.intensities = list(msg.intensities[quarter + half:]) + list(msg.intensities[:quarter])
-            else:
-                filtered_msg.intensities = []
-            filtered_msg.angle_min = math.pi / 2.0
-            filtered_msg.angle_max = 3.0 * math.pi / 2.0
+            # Giữ nửa sau, gán nửa trước thành inf
+            for i in range(quarter, quarter + half):
+                ranges[i] = float('inf')
+                if intensities: intensities[i] = 0.0
 
         elif self.DIRECTION == 'LEFT':
-            # Nửa trái: từ 0° đến +180°
-            start_idx = half
-            end_idx = total_pts
-            filtered_msg.ranges = list(msg.ranges[start_idx:end_idx])
-            filtered_msg.intensities = list(msg.intensities[start_idx:end_idx]) if msg.intensities else []
-            filtered_msg.angle_min = 0.0
-            filtered_msg.angle_max = math.pi
+            # Giữ nửa trái, gán nửa phải thành inf
+            for i in range(0, half):
+                ranges[i] = float('inf')
+                if intensities: intensities[i] = 0.0
 
         elif self.DIRECTION == 'RIGHT':
-            # Nửa phải: từ -180° đến 0°
-            start_idx = 0
-            end_idx = half
-            filtered_msg.ranges = list(msg.ranges[start_idx:end_idx])
-            filtered_msg.intensities = list(msg.intensities[start_idx:end_idx]) if msg.intensities else []
-            filtered_msg.angle_min = -math.pi
-            filtered_msg.angle_max = 0.0
+            # Giữ nửa phải, gán nửa trái thành inf
+            for i in range(half, total_pts):
+                ranges[i] = float('inf')
+                if intensities: intensities[i] = 0.0
 
         else:
             self.get_logger().error(f'Hướng không hợp lệ: {self.DIRECTION}')
             return
+
+        filtered_msg.ranges = ranges
+        filtered_msg.intensities = intensities
 
         self.publisher.publish(filtered_msg)
 

@@ -1,1 +1,1 @@
-/media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot/ament_cmake_core/lab_botConfig.cmake
+/root/ros2_ws/build/lab_bot/ament_cmake_core/lab_botConfig.cmake

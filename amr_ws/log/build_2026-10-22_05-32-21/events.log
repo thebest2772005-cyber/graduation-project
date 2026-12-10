@@ -1,0 +1,477 @@
+[0.000000] (-) TimerEvent: {}
+[0.000769] (astra_camera_msgs) JobQueued: {'identifier': 'astra_camera_msgs', 'dependencies': OrderedDict()}
+[0.001038] (lab_bot) JobQueued: {'identifier': 'lab_bot', 'dependencies': OrderedDict()}
+[0.001291] (astra_camera) JobQueued: {'identifier': 'astra_camera', 'dependencies': OrderedDict([('astra_camera_msgs', '/root/ros2_ws/install/astra_camera_msgs')])}
+[0.001374] (astra_camera_msgs) JobStarted: {'identifier': 'astra_camera_msgs'}
+[0.010920] (lab_bot) JobStarted: {'identifier': 'lab_bot'}
+[0.018172] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'cmake'}
+[0.019227] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'build'}
+[0.020187] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/astra_camera_msgs', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/astra_camera_msgs', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera/lib:/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[0.026107] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'cmake'}
+[0.027157] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'build'}
+[0.028441] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/lab_bot', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera/lib:/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[0.099762] (-) TimerEvent: {}
+[0.108392] (lab_bot) CommandEnded: {'returncode': 0}
+[0.108984] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'install'}
+[0.125484] (astra_camera_msgs) StdoutLine: {'line': b'[  1%] Built target astra_camera_msgs__rs\n'}
+[0.131626] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/lab_bot'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera/lib:/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[0.135423] (astra_camera_msgs) StdoutLine: {'line': b'[  2%] Built target astra_camera_msgs__cpp\n'}
+[0.148641] (lab_bot) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.151158] (lab_bot) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.151562] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/Lidar.launch.py\n'}
+[0.152074] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-310.pyc\n'}
+[0.152658] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-312.pyc\n'}
+[0.153221] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/mapping.launch.cpython-312.pyc\n'}
+[0.154246] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/nav_rl.launch.cpython-310.pyc\n'}
+[0.154567] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/odom_publisher.cpython-310.pyc\n'}
+[0.155390] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/sim.launch.cpython-310.pyc\n'}
+[0.155633] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/bringup.launch.py\n'}
+[0.156451] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/cmd_vel_sender.launch.py\n'}
+[0.156676] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/depth_camera.launch.py\n'}
+[0.157986] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/mapping.launch.py\n'}
+[0.158504] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/nav_rl.launch.py\n'}
+[0.158771] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_publisher.py\n'}
+[0.159725] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_receive.py\n'}
+[0.160029] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/sim.launch.py\n'}
+[0.160925] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam.launch.py\n'}
+[0.161205] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam_rl.launch.py\n'}
+[0.162581] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params BK1.yaml\n'}
+[0.163142] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params.yaml\n'}
+[0.163438] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/rplidar.yaml\n'}
+[0.163551] (astra_camera_msgs) StdoutLine: {'line': b'[ 13%] Built target astra_camera_msgs__rosidl_generator_c\n'}
+[0.163725] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_localization_params.yaml\n'}
+[0.164612] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_params_rl.yaml\n'}
+[0.164804] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_rl_params.yaml\n'}
+[0.165237] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_toolbox.yaml\n'}
+[0.166022] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.pgm\n'}
+[0.167059] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.yaml\n'}
+[0.168050] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.pgm\n'}
+[0.168970] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.yaml\n'}
+[0.170045] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/base.urdf.xacro\n'}
+[0.170878] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/gazebo.urdf.xacro\n'}
+[0.172188] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/lab_robot.urdf.xacro\n'}
+[0.173252] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/macros.urdf.xacro\n'}
+[0.175133] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/materials.urdf.xacro\n'}
+[0.176118] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/properties.urdf.xacro\n'}
+[0.177014] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/sensors.urdf.xacro\n'}
+[0.177137] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/wheels.urdf.xacro\n'}
+[0.177977] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/emty.world\n'}
+[0.179278] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office.world\n'}
+[0.180413] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office_official.world\n'}
+[0.181143] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/simulation_map.world\n'}
+[0.182331] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/rviz/robot.rviz\n'}
+[0.183089] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/odom_receiver.py\n'}
+[0.183342] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/cmd_vel_sender.py\n'}
+[0.183817] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/scan_filter.py\n'}
+[0.186354] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/package_run_dependencies/lab_bot\n'}
+[0.186658] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/parent_prefix_path/lab_bot\n'}
+[0.186760] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.sh\n'}
+[0.186838] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.dsv\n'}
+[0.186923] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.sh\n'}
+[0.187059] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.dsv\n'}
+[0.187138] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.bash\n'}
+[0.187246] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.sh\n'}
+[0.187325] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.zsh\n'}
+[0.187680] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.dsv\n'}
+[0.188089] (lab_bot) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/package.dsv\n'}
+[0.188393] (astra_camera_msgs) StdoutLine: {'line': b'[ 13%] Built target ament_cmake_python_symlink_astra_camera_msgs\n'}
+[0.199868] (-) TimerEvent: {}
+[0.208371] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/packages/lab_bot\n'}
+[0.209137] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig.cmake\n'}
+[0.209666] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig-version.cmake\n'}
+[0.210158] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/package.xml\n'}
+[0.214413] (lab_bot) CommandEnded: {'returncode': 0}
+[0.227464] (astra_camera_msgs) StdoutLine: {'line': b'[ 25%] Built target astra_camera_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.244408] (astra_camera_msgs) StdoutLine: {'line': b'[ 36%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.257688] (astra_camera_msgs) StdoutLine: {'line': b'[ 47%] Built target astra_camera_msgs__rosidl_typesupport_cpp\n'}
+[0.272363] (lab_bot) JobEnded: {'identifier': 'lab_bot', 'rc': 0}
+[0.282312] (astra_camera_msgs) StdoutLine: {'line': b'[ 59%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.300283] (-) TimerEvent: {}
+[0.400763] (-) TimerEvent: {}
+[0.404241] (astra_camera_msgs) StdoutLine: {'line': b'[ 70%] Built target astra_camera_msgs__rosidl_typesupport_c\n'}
+[0.409877] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c\n'}
+[0.452326] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Built target astra_camera_msgs\n'}
+[0.494092] (astra_camera_msgs) StdoutLine: {'line': b'[ 83%] Built target astra_camera_msgs__py\n'}
+[0.500896] (-) TimerEvent: {}
+[0.539058] (astra_camera_msgs) StdoutLine: {'line': b'[ 93%] Built target astra_camera_msgs__rosidl_generator_py\n'}
+[0.588979] (astra_camera_msgs) StdoutLine: {'line': b'[ 96%] Built target astra_camera_msgs__rosidl_typesupport_c__pyext\n'}
+[0.591950] (astra_camera_msgs) StdoutLine: {'line': b'[ 97%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[0.594959] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.600986] (-) TimerEvent: {}
+[0.670137] (astra_camera_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[0.671267] (astra_camera_msgs) StdoutLine: {'line': b'writing astra_camera_msgs.egg-info/PKG-INFO\n'}
+[0.671651] (astra_camera_msgs) StdoutLine: {'line': b'writing dependency_links to astra_camera_msgs.egg-info/dependency_links.txt\n'}
+[0.671892] (astra_camera_msgs) StdoutLine: {'line': b'writing top-level names to astra_camera_msgs.egg-info/top_level.txt\n'}
+[0.674923] (astra_camera_msgs) StdoutLine: {'line': b"reading manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'\n"}
+[0.675884] (astra_camera_msgs) StdoutLine: {'line': b"writing manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'\n"}
+[0.701098] (-) TimerEvent: {}
+[0.739522] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_astra_camera_msgs_egg\n'}
+[0.763060] (astra_camera_msgs) CommandEnded: {'returncode': 0}
+[0.764023] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'install'}
+[0.764416] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/astra_camera_msgs'], 'cwd': '/root/ros2_ws/build/astra_camera_msgs', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera/lib:/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[0.779792] (astra_camera_msgs) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.780747] (astra_camera_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.781072] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/astra_camera_msgs\n'}
+[0.782059] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__functions.h\n'}
+[0.782304] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.h\n'}
+[0.782520] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.h\n'}
+[0.782690] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__functions.h\n'}
+[0.782878] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.h\n'}
+[0.783119] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.h\n'}
+[0.783378] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__functions.h\n'}
+[0.783523] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.h\n'}
+[0.783645] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.h\n'}
+[0.783765] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.h\n'}
+[0.783880] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.h\n'}
+[0.784005] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.h\n'}
+[0.784213] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.784431] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__functions.h\n'}
+[0.784567] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.h\n'}
+[0.784697] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.h\n'}
+[0.784806] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__functions.h\n'}
+[0.784909] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.h\n'}
+[0.785059] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.h\n'}
+[0.785156] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__functions.h\n'}
+[0.785379] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.h\n'}
+[0.785514] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.h\n'}
+[0.785603] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__functions.h\n'}
+[0.785699] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.h\n'}
+[0.785796] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.h\n'}
+[0.785929] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__functions.h\n'}
+[0.786172] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.h\n'}
+[0.786583] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.h\n'}
+[0.786989] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__functions.h\n'}
+[0.787351] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.h\n'}
+[0.787696] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.h\n'}
+[0.788045] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.h\n'}
+[0.788378] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.h\n'}
+[0.788693] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.h\n'}
+[0.788944] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.h\n'}
+[0.789339] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.h\n'}
+[0.789486] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.h\n'}
+[0.789636] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.sh\n'}
+[0.789813] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.dsv\n'}
+[0.789966] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790065] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790276] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790372] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.790448] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790575] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790665] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790739] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790879] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_c.h\n'}
+[0.790962] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[0.791038] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_c.h\n'}
+[0.791181] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h\n'}
+[0.791399] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h\n'}
+[0.791812] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.792090] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_c.h\n'}
+[0.792189] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_c.h\n'}
+[0.792279] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_c.h\n'}
+[0.792352] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_c.h\n'}
+[0.792424] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_c.h\n'}
+[0.792640] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_c.h\n'}
+[0.792963] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__builder.hpp\n'}
+[0.793240] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.hpp\n'}
+[0.793386] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__traits.hpp\n'}
+[0.793499] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.hpp\n'}
+[0.793617] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__builder.hpp\n'}
+[0.793855] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.hpp\n'}
+[0.793940] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__traits.hpp\n'}
+[0.794042] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.hpp\n'}
+[0.794155] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__builder.hpp\n'}
+[0.794367] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.hpp\n'}
+[0.794606] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__traits.hpp\n'}
+[0.795165] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.hpp\n'}
+[0.795290] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.hpp\n'}
+[0.795370] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.hpp\n'}
+[0.795442] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.hpp\n'}
+[0.795607] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.795862] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__builder.hpp\n'}
+[0.796087] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.hpp\n'}
+[0.796175] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__traits.hpp\n'}
+[0.796262] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.hpp\n'}
+[0.796354] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__builder.hpp\n'}
+[0.796474] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.hpp\n'}
+[0.796876] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__traits.hpp\n'}
+[0.797029] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.hpp\n'}
+[0.797109] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__builder.hpp\n'}
+[0.797201] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.hpp\n'}
+[0.797281] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__traits.hpp\n'}
+[0.797395] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.hpp\n'}
+[0.797507] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__builder.hpp\n'}
+[0.797585] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.hpp\n'}
+[0.797841] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__traits.hpp\n'}
+[0.797959] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.hpp\n'}
+[0.798384] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__builder.hpp\n'}
+[0.798783] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.hpp\n'}
+[0.799184] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__traits.hpp\n'}
+[0.799330] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.hpp\n'}
+[0.799410] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__builder.hpp\n'}
+[0.799482] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.hpp\n'}
+[0.799553] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__traits.hpp\n'}
+[0.799625] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.hpp\n'}
+[0.799695] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.hpp\n'}
+[0.799782] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.hpp\n'}
+[0.799852] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.hpp\n'}
+[0.799949] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.hpp\n'}
+[0.800068] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.hpp\n'}
+[0.800192] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.hpp\n'}
+[0.800569] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.801019] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.801332] (-) TimerEvent: {}
+[0.801636] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.802053] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.802496] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.802617] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.802706] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.802780] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.802852] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.803304] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.803679] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.803902] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.803993] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.804073] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.804167] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.804689] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.805039] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.805421] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.805655] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.806034] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.sh\n'}
+[0.806356] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.dsv\n'}
+[0.806687] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/PKG-INFO\n'}
+[0.807048] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[0.807375] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[0.807712] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/top_level.txt\n'}
+[0.807863] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/__init__.py\n'}
+[0.808235] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[0.808538] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.808799] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.808882] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.808955] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.809028] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.809119] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/libastra_camera_msgs__rosidl_generator_py.so\n'}
+[0.809207] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/__init__.py\n'}
+[0.809284] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info.py\n'}
+[0.809827] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info_s.c\n'}
+[0.810239] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics.py\n'}
+[0.810588] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics_s.c\n'}
+[0.810910] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata.py\n'}
+[0.811105] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata_s.c\n'}
+[0.811205] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/__init__.py\n'}
+[0.811288] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info.py\n'}
+[0.811722] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info_s.c\n'}
+[0.812003] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params.py\n'}
+[0.812257] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params_s.c\n'}
+[0.812535] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info.py\n'}
+[0.812723] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info_s.c\n'}
+[0.813044] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32.py\n'}
+[0.813330] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32_s.c\n'}
+[0.813434] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string.py\n'}
+[0.813725] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string_s.c\n'}
+[0.814022] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32.py\n'}
+[0.814346] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32_s.c\n'}
+[0.814665] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.814935] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.815206] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.815530] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/rust_packages/astra_camera_msgs\n'}
+[0.815632] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/Cargo.toml\n'}
+[0.815988] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/build.rs\n'}
+[0.816222] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/lib.rs\n'}
+[0.816551] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/msg.rs\n'}
+[0.816759] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/msg/rmw.rs\n'}
+[0.817010] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/srv.rs\n'}
+[0.817093] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/srv/rmw.rs\n'}
+[0.817506] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.idl\n'}
+[0.817619] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.idl\n'}
+[0.817929] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.idl\n'}
+[0.818188] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.idl\n'}
+[0.818366] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.idl\n'}
+[0.818695] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.idl\n'}
+[0.818785] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.idl\n'}
+[0.819126] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.idl\n'}
+[0.819364] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.idl\n'}
+[0.819620] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.msg\n'}
+[0.819704] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.msg\n'}
+[0.820089] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.msg\n'}
+[0.820224] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.srv\n'}
+[0.820526] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Request.msg\n'}
+[0.820617] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Response.msg\n'}
+[0.820690] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.srv\n'}
+[0.820760] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Request.msg\n'}
+[0.820834] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Response.msg\n'}
+[0.820902] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.srv\n'}
+[0.820970] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Request.msg\n'}
+[0.821038] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Response.msg\n'}
+[0.821134] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.srv\n'}
+[0.821226] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Request.msg\n'}
+[0.821305] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Response.msg\n'}
+[0.821374] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.srv\n'}
+[0.821444] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Request.msg\n'}
+[0.821516] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Response.msg\n'}
+[0.821583] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.srv\n'}
+[0.821654] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Request.msg\n'}
+[0.821725] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Response.msg\n'}
+[0.821799] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/package_run_dependencies/astra_camera_msgs\n'}
+[0.821874] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/parent_prefix_path/astra_camera_msgs\n'}
+[0.821948] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.sh\n'}
+[0.822036] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.dsv\n'}
+[0.822113] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.sh\n'}
+[0.822205] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.dsv\n'}
+[0.822308] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.bash\n'}
+[0.822380] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.sh\n'}
+[0.822449] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.zsh\n'}
+[0.822519] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.dsv\n'}
+[0.822591] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/package.dsv\n'}
+[0.836653] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/packages/astra_camera_msgs\n'}
+[0.836986] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[0.837124] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.837289] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.837423] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.837544] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.837713] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.837894] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.838079] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[0.838363] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig.cmake\n'}
+[0.838525] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig-version.cmake\n'}
+[0.838645] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/package.xml\n'}
+[0.838968] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_c.so\n'}
+[0.839447] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[0.839993] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_c.so\n'}
+[0.840427] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_c.so\n'}
+[0.840841] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.841286] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[0.841681] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_cpp.so\n'}
+[0.884565] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs'...\n"}
+[0.884983] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg'...\n"}
+[0.885182] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv'...\n"}
+[0.894456] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_py.so\n'}
+[0.894809] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport.cmake\n'}
+[0.895026] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport-release.cmake\n'}
+[0.895267] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.895422] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[0.895568] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.895665] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[0.895898] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport.cmake\n'}
+[0.896084] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport-release.cmake\n'}
+[0.896309] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cppExport.cmake\n'}
+[0.896451] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.896537] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[0.896614] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.896690] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[0.896767] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[0.896843] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport-release.cmake\n'}
+[0.896918] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport.cmake\n'}
+[0.897012] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport-release.cmake\n'}
+[0.899758] (astra_camera_msgs) CommandEnded: {'returncode': 0}
+[0.902051] (-) TimerEvent: {}
+[0.933200] (astra_camera_msgs) JobEnded: {'identifier': 'astra_camera_msgs', 'rc': 0}
+[0.937953] (astra_camera) JobStarted: {'identifier': 'astra_camera'}
+[0.946008] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'cmake'}
+[0.947047] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'build'}
+[0.947451] (astra_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/astra_camera', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/astra_camera', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera_msgs/lib:/root/ros2_ws/install/astra_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/opt/ros/humble')]), 'shell': False}
+[1.002198] (-) TimerEvent: {}
+[1.083097] (astra_camera) StdoutLine: {'line': b'[ 68%] Built target astra_camera\n'}
+[1.103372] (-) TimerEvent: {}
+[1.130487] (astra_camera) StdoutLine: {'line': b'[ 78%] Built target clean_shm_node\n'}
+[1.139299] (astra_camera) StdoutLine: {'line': b'[ 89%] Built target list_devices_node\n'}
+[1.143248] (astra_camera) StdoutLine: {'line': b'[100%] Built target astra_camera_node\n'}
+[1.163740] (astra_camera) CommandEnded: {'returncode': 0}
+[1.164635] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'install'}
+[1.165871] (astra_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/astra_camera'], 'cwd': '/root/ros2_ws/build/astra_camera', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera_msgs/lib:/root/ros2_ws/install/astra_camera/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/root/ros2_ws/install/lab_bot:/root/ros2_ws/install/astra_camera:/opt/ros/humble')]), 'shell': False}
+[1.178539] (astra_camera) StdoutLine: {'line': b'-- Install configuration: "Debug"\n'}
+[1.179719] (astra_camera) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.180204] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib/libastra_camera.so\n'}
+[1.180455] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib//libOpenNI2.so\n'}
+[1.180998] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/OniFile.ini\n'}
+[1.181188] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/libOniFile.so\n'}
+[1.181526] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/liborbbec.so\n'}
+[1.181709] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/orbbec.ini\n'}
+[1.182065] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib/astra_camera//list_devices_node\n'}
+[1.182298] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib/astra_camera//clean_shm_node\n'}
+[1.182483] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/lib/astra_camera//astra_camera_node\n'}
+[1.183503] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/constants.h\n'}
+[1.183706] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/dynamic_params.h\n'}
+[1.183871] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/json.hpp\n'}
+[1.184015] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_camera_node.h\n'}
+[1.184124] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_camera_node_factory.h\n'}
+[1.184277] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_context.h\n'}
+[1.184392] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_timer_filter.h\n'}
+[1.184509] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/depth_traits.h\n'}
+[1.184645] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_proc.h\n'}
+[1.184803] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyz.h\n'}
+[1.184970] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyzrgb.h\n'}
+[1.185138] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/ros_param_backend.h\n'}
+[1.185423] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/types.h\n'}
+[1.185543] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/utils.h\n'}
+[1.185683] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/astra_camera/uvc_camera_driver.h\n'}
+[1.185895] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/magic_enum/magic_enum.hpp\n'}
+[1.186068] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/Android-Arm/OniPlatformAndroid-Arm.h\n'}
+[1.186329] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/Driver/OniDriverAPI.h\n'}
+[1.186483] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/Driver/OniDriverTypes.h\n'}
+[1.186630] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/KinectProperties.h\n'}
+[1.186781] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/Linux-Arm/OniPlatformLinux-Arm.h\n'}
+[1.186983] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/Linux-x86/OniPlatformLinux-x86.h\n'}
+[1.187142] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/MacOSX/OniPlatformMacOSX.h\n'}
+[1.187362] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniCAPI.h\n'}
+[1.187566] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniCEnums.h\n'}
+[1.187761] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniCProperties.h\n'}
+[1.187889] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniCTypes.h\n'}
+[1.187986] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniEnums.h\n'}
+[1.188171] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniPlatform.h\n'}
+[1.188394] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniProperties.h\n'}
+[1.188605] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniTest.h\n'}
+[1.188767] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OniVersion.h\n'}
+[1.188935] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/OpenNI.h\n'}
+[1.189076] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/PS1080.h\n'}
+[1.189235] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/PSLink.h\n'}
+[1.189428] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/PrimeSense.h\n'}
+[1.189593] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/SonixCamera.h\n'}
+[1.189772] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/include/openni2/util.h\n'}
+[1.189923] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/.gitkeep\n'}
+[1.190115] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astra.launch.xml\n'}
+[1.190422] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astra_pro.launch.xml\n'}
+[1.190546] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astro_pro_plus.launch.xml\n'}
+[1.190628] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dc1.launch.xml\n'}
+[1.190716] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dcw.launch.xml\n'}
+[1.190797] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dw.launch.xml\n'}
+[1.190874] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_pro.launch.xml\n'}
+[1.190950] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_u3.launch.xml\n'}
+[1.191064] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/deeyea.launch.xml\n'}
+[1.191246] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/embedded_s.launch.xml\n'}
+[1.191336] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/embedded_u3.launch.xml\n'}
+[1.191412] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini.launch.xml\n'}
+[1.191482] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini_e.launch.xml\n'}
+[1.191572] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini_e_lite.launch.xml\n'}
+[1.191652] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/list_devices.launch.xml\n'}
+[1.191828] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_astra.launch.xml\n'}
+[1.191952] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_dabai_dcw.launch.xml\n'}
+[1.192092] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_dabai_pro.launch.xml\n'}
+[1.192232] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_deeyea.launch.xml\n'}
+[1.192355] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_gemini.launch.xml\n'}
+[1.192495] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/stereo_s.launch.xml\n'}
+[1.192579] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/stereo_s_u3.launch.xml\n'}
+[1.192741] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/library_path.sh\n'}
+[1.192938] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/library_path.dsv\n'}
+[1.193148] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/package_run_dependencies/astra_camera\n'}
+[1.193367] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/parent_prefix_path/astra_camera\n'}
+[1.193584] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/ament_prefix_path.sh\n'}
+[1.193772] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/ament_prefix_path.dsv\n'}
+[1.193965] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/path.sh\n'}
+[1.194131] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/path.dsv\n'}
+[1.194291] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.bash\n'}
+[1.194468] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.sh\n'}
+[1.194677] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.zsh\n'}
+[1.194896] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.dsv\n'}
+[1.195075] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/package.dsv\n'}
+[1.203467] (-) TimerEvent: {}
+[1.210524] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/packages/astra_camera\n'}
+[1.210850] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.210957] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.211121] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.211319] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig.cmake\n'}
+[1.211497] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig-version.cmake\n'}
+[1.211653] (astra_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera/share/astra_camera/package.xml\n'}
+[1.214549] (astra_camera) CommandEnded: {'returncode': 0}
+[1.246128] (astra_camera) JobEnded: {'identifier': 'astra_camera', 'rc': 0}
+[1.247309] (-) EventReactorShutdown: {}

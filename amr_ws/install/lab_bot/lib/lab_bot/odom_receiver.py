@@ -1,1 +1,1 @@
-/media/giabao/HDD/HDD/DATN/Software/amr_ws/src/lab_bot/scripts/odom_receiver.py
+/root/ros2_ws/src/lab_bot/scripts/odom_receiver.py

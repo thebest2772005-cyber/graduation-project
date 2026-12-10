@@ -20,6 +20,7 @@ install(
     scripts/odom_receiver.py
     scripts/cmd_vel_sender.py
     scripts/scan_filter.py
+    scripts/sync_params.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

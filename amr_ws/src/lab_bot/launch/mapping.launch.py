@@ -31,8 +31,7 @@ def generate_launch_description():
                 'map_frame': 'map',
 
                 # 🔥 USE FILTERED SCAN
-                'scan_topic': '/scan',
-                # 'scan_topic': '/scan',
+                'scan_topic': '/scan_filtered',
 
                 # 🔥 BASIC TUNING
                 'map_update_interval': 2.0,

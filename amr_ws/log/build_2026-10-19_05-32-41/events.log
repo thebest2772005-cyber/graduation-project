@@ -1,0 +1,2404 @@
+[0.000000] (-) TimerEvent: {}
+[0.000703] (astra_camera_msgs) JobQueued: {'identifier': 'astra_camera_msgs', 'dependencies': OrderedDict()}
+[0.000934] (lab_bot) JobQueued: {'identifier': 'lab_bot', 'dependencies': OrderedDict()}
+[0.001098] (astra_camera) JobQueued: {'identifier': 'astra_camera', 'dependencies': OrderedDict([('astra_camera_msgs', '/root/ros2_ws/install/astra_camera_msgs')])}
+[0.002125] (astra_camera_msgs) JobStarted: {'identifier': 'astra_camera_msgs'}
+[0.027594] (lab_bot) JobStarted: {'identifier': 'lab_bot'}
+[0.041275] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'cmake'}
+[0.042177] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs', '-DCMAKE_BUILD_TYPE=Release', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/astra_camera_msgs'], 'cwd': '/root/ros2_ws/build/astra_camera_msgs', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.045239] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'cmake'}
+[0.046601] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '/root/ros2_ws/src/lab_bot', '-DCMAKE_BUILD_TYPE=Release', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/lab_bot'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.081540] (lab_bot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.098330] (-) TimerEvent: {}
+[0.201874] (-) TimerEvent: {}
+[0.237124] (astra_camera_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.302043] (-) TimerEvent: {}
+[0.402482] (-) TimerEvent: {}
+[0.420967] (astra_camera_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.452923] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.502748] (-) TimerEvent: {}
+[0.509050] (lab_bot) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.602968] (-) TimerEvent: {}
+[0.654931] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.671171] (astra_camera_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.676177] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.679801] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.687034] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.703799] (-) TimerEvent: {}
+[0.762489] (lab_bot) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.781519] (lab_bot) StdoutLine: {'line': b'-- Generating done\n'}
+[0.788788] (lab_bot) StdoutLine: {'line': b'-- Build files have been written to: /root/ros2_ws/build/lab_bot\n'}
+[0.792699] (lab_bot) CommandEnded: {'returncode': 0}
+[0.793720] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'build'}
+[0.794823] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/lab_bot', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.804401] (-) TimerEvent: {}
+[0.907316] (-) TimerEvent: {}
+[0.920394] (lab_bot) CommandEnded: {'returncode': 0}
+[0.921320] (lab_bot) JobProgress: {'identifier': 'lab_bot', 'progress': 'install'}
+[0.944001] (lab_bot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/lab_bot'], 'cwd': '/root/ros2_ws/build/lab_bot', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/lab_bot'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.948465] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.948916] (astra_camera_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.949008] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.949084] (astra_camera_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.963287] (astra_camera_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.963613] (lab_bot) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.963747] (lab_bot) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.964006] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/Lidar.launch.py\n'}
+[0.964111] (lab_bot) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-310.pyc\n'}
+[0.994912] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-312.pyc\n'}
+[0.995989] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/mapping.launch.cpython-312.pyc\n'}
+[0.996674] (lab_bot) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/nav_rl.launch.cpython-310.pyc\n'}
+[1.009608] (-) TimerEvent: {}
+[1.023250] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/odom_publisher.cpython-310.pyc\n'}
+[1.023774] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/sim.launch.cpython-310.pyc\n'}
+[1.023946] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/bringup.launch.py\n'}
+[1.024043] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/cmd_vel_sender.launch.py\n'}
+[1.024264] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/mapping.launch.py\n'}
+[1.024368] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/nav_rl.launch.py\n'}
+[1.024484] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_publisher.py\n'}
+[1.024568] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_receive.py\n'}
+[1.024643] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/sim.launch.py\n'}
+[1.024843] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam.launch.py\n'}
+[1.024950] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam_rl.launch.py\n'}
+[1.025159] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params BK1.yaml\n'}
+[1.025261] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params.yaml\n'}
+[1.025460] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/rplidar.yaml\n'}
+[1.025578] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_localization_params.yaml\n'}
+[1.025658] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_params_rl.yaml\n'}
+[1.025852] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_rl_params.yaml\n'}
+[1.025950] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_toolbox.yaml\n'}
+[1.026138] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.pgm\n'}
+[1.026358] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.yaml\n'}
+[1.026482] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.pgm\n'}
+[1.027551] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.yaml\n'}
+[1.028087] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/base.urdf.xacro\n'}
+[1.028255] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/gazebo.urdf.xacro\n'}
+[1.028345] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/lab_robot.urdf.xacro\n'}
+[1.028463] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/macros.urdf.xacro\n'}
+[1.028549] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/materials.urdf.xacro\n'}
+[1.028648] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/properties.urdf.xacro\n'}
+[1.028734] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/sensors.urdf.xacro\n'}
+[1.031171] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/wheels.urdf.xacro\n'}
+[1.032524] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/emty.world\n'}
+[1.040438] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office.world\n'}
+[1.043095] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office_official.world\n'}
+[1.043523] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/simulation_map.world\n'}
+[1.043814] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/rviz/robot.rviz\n'}
+[1.048816] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/odom_receiver.py\n'}
+[1.048946] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/cmd_vel_sender.py\n'}
+[1.049040] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/lib/lab_bot/scan_filter.py\n'}
+[1.049137] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/package_run_dependencies/lab_bot\n'}
+[1.049226] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/parent_prefix_path/lab_bot\n'}
+[1.049309] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.sh\n'}
+[1.049412] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.dsv\n'}
+[1.049500] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.sh\n'}
+[1.049572] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.dsv\n'}
+[1.049657] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.bash\n'}
+[1.049749] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.sh\n'}
+[1.049824] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.zsh\n'}
+[1.049914] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.dsv\n'}
+[1.050023] (lab_bot) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/package.dsv\n'}
+[1.066533] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/packages/lab_bot\n'}
+[1.066846] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig.cmake\n'}
+[1.066934] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig-version.cmake\n'}
+[1.067011] (lab_bot) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/lab_bot/share/lab_bot/package.xml\n'}
+[1.077914] (lab_bot) CommandEnded: {'returncode': 0}
+[1.109734] (-) TimerEvent: {}
+[1.171653] (lab_bot) JobEnded: {'identifier': 'lab_bot', 'rc': 0}
+[1.209933] (-) TimerEvent: {}
+[1.310411] (-) TimerEvent: {}
+[1.324907] (astra_camera_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.410561] (-) TimerEvent: {}
+[1.470866] (astra_camera_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.510743] (-) TimerEvent: {}
+[1.611296] (-) TimerEvent: {}
+[1.711918] (-) TimerEvent: {}
+[1.812593] (-) TimerEvent: {}
+[1.974171] (-) TimerEvent: {}
+[1.982854] (astra_camera_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.994810] (astra_camera_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.016439] (astra_camera_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.074399] (-) TimerEvent: {}
+[2.129329] (astra_camera_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.174553] (-) TimerEvent: {}
+[2.229128] (astra_camera_msgs) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[2.274667] (-) TimerEvent: {}
+[2.374896] (-) TimerEvent: {}
+[2.475176] (-) TimerEvent: {}
+[2.575507] (-) TimerEvent: {}
+[2.675744] (-) TimerEvent: {}
+[2.776023] (-) TimerEvent: {}
+[2.876360] (-) TimerEvent: {}
+[2.976794] (-) TimerEvent: {}
+[3.077153] (-) TimerEvent: {}
+[3.177482] (-) TimerEvent: {}
+[3.183435] (astra_camera_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.277588] (-) TimerEvent: {}
+[3.377905] (-) TimerEvent: {}
+[3.478408] (-) TimerEvent: {}
+[3.579115] (-) TimerEvent: {}
+[3.679577] (-) TimerEvent: {}
+[3.780026] (-) TimerEvent: {}
+[3.790299] (astra_camera_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.880127] (-) TimerEvent: {}
+[3.980439] (-) TimerEvent: {}
+[4.080877] (-) TimerEvent: {}
+[4.181755] (-) TimerEvent: {}
+[4.282290] (-) TimerEvent: {}
+[4.382733] (-) TimerEvent: {}
+[4.483079] (-) TimerEvent: {}
+[4.567936] (astra_camera_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.583296] (-) TimerEvent: {}
+[4.609029] (astra_camera_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[4.618564] (astra_camera_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[4.667586] (astra_camera_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[4.667890] (astra_camera_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[4.667978] (astra_camera_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[4.668118] (astra_camera_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[4.683447] (-) TimerEvent: {}
+[4.707145] (astra_camera_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[4.783705] (-) TimerEvent: {}
+[4.884181] (-) TimerEvent: {}
+[4.984561] (-) TimerEvent: {}
+[5.066517] (astra_camera_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.084777] (-) TimerEvent: {}
+[5.158913] (astra_camera_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[5.165234] (astra_camera_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.168291] (astra_camera_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.175360] (astra_camera_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.184916] (-) TimerEvent: {}
+[5.285399] (-) TimerEvent: {}
+[5.290966] (astra_camera_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[5.324247] (astra_camera_msgs) StdoutLine: {'line': b'-- Build files have been written to: /root/ros2_ws/build/astra_camera_msgs\n'}
+[5.367968] (astra_camera_msgs) CommandEnded: {'returncode': 0}
+[5.369502] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'build'}
+[5.370185] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/astra_camera_msgs', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/astra_camera_msgs', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.385699] (-) TimerEvent: {}
+[5.474385] (astra_camera_msgs) StdoutLine: {'line': b'[  1%] Generating C code for ROS interfaces\n'}
+[5.487634] (-) TimerEvent: {}
+[5.504825] (astra_camera_msgs) StdoutLine: {'line': b'[  2%] Generating C++ code for ROS interfaces\n'}
+[5.509276] (astra_camera_msgs) StdoutLine: {'line': b'[  3%] Generating Rust code for ROS interfaces\n'}
+[5.560282] (astra_camera_msgs) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_symlink_astra_camera_msgs\n'}
+[5.589604] (-) TimerEvent: {}
+[5.690500] (-) TimerEvent: {}
+[5.790968] (-) TimerEvent: {}
+[5.891495] (-) TimerEvent: {}
+[5.993605] (-) TimerEvent: {}
+[6.094436] (-) TimerEvent: {}
+[6.173000] (astra_camera_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[6.174163] (astra_camera_msgs) StdoutLine: {'line': b'creating astra_camera_msgs.egg-info\n'}
+[6.174800] (astra_camera_msgs) StdoutLine: {'line': b'writing astra_camera_msgs.egg-info/PKG-INFO\n'}
+[6.175514] (astra_camera_msgs) StdoutLine: {'line': b'writing dependency_links to astra_camera_msgs.egg-info/dependency_links.txt\n'}
+[6.176412] (astra_camera_msgs) StdoutLine: {'line': b'writing top-level names to astra_camera_msgs.egg-info/top_level.txt\n'}
+[6.176723] (astra_camera_msgs) StdoutLine: {'line': b"writing manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'\n"}
+[6.184963] (astra_camera_msgs) StdoutLine: {'line': b"reading manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'\n"}
+[6.185412] (astra_camera_msgs) StdoutLine: {'line': b"writing manifest file 'astra_camera_msgs.egg-info/SOURCES.txt'\n"}
+[6.194665] (-) TimerEvent: {}
+[6.296641] (-) TimerEvent: {}
+[6.320115] (astra_camera_msgs) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_astra_camera_msgs_egg\n'}
+[6.396915] (-) TimerEvent: {}
+[6.497641] (-) TimerEvent: {}
+[6.601567] (-) TimerEvent: {}
+[6.702221] (-) TimerEvent: {}
+[6.758478] (astra_camera_msgs) StdoutLine: {'line': b'[  3%] Built target astra_camera_msgs__rs\n'}
+[6.802426] (-) TimerEvent: {}
+[6.903790] (-) TimerEvent: {}
+[7.005879] (-) TimerEvent: {}
+[7.106234] (-) TimerEvent: {}
+[7.206512] (-) TimerEvent: {}
+[7.307572] (-) TimerEvent: {}
+[7.409641] (-) TimerEvent: {}
+[7.512624] (-) TimerEvent: {}
+[7.614722] (-) TimerEvent: {}
+[7.715206] (-) TimerEvent: {}
+[7.792046] (astra_camera_msgs) StdoutLine: {'line': b'[  3%] Built target astra_camera_msgs__cpp\n'}
+[7.815555] (-) TimerEvent: {}
+[7.837818] (astra_camera_msgs) StdoutLine: {'line': b'[  4%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[7.842494] (astra_camera_msgs) StdoutLine: {'line': b'[  5%] Generating C++ introspection for ROS interfaces\n'}
+[7.873581] (astra_camera_msgs) StdoutLine: {'line': b'[  6%] Generating C++ type support dispatch for ROS interfaces\n'}
+[7.915637] (-) TimerEvent: {}
+[8.017143] (-) TimerEvent: {}
+[8.118333] (-) TimerEvent: {}
+[8.219513] (-) TimerEvent: {}
+[8.321450] (-) TimerEvent: {}
+[8.421938] (-) TimerEvent: {}
+[8.423738] (astra_camera_msgs) StdoutLine: {'line': b'[  7%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/device_info__functions.c.o\n'}
+[8.522277] (-) TimerEvent: {}
+[8.623269] (-) TimerEvent: {}
+[8.676944] (astra_camera_msgs) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/extrinsics__functions.c.o\n'}
+[8.723481] (-) TimerEvent: {}
+[8.827027] (-) TimerEvent: {}
+[8.927304] (-) TimerEvent: {}
+[8.933640] (astra_camera_msgs) StdoutLine: {'line': b'[  9%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/msg/detail/metadata__functions.c.o\n'}
+[9.028812] (-) TimerEvent: {}
+[9.129300] (-) TimerEvent: {}
+[9.230070] (-) TimerEvent: {}
+[9.273870] (astra_camera_msgs) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_device_info__functions.c.o\n'}
+[9.330283] (-) TimerEvent: {}
+[9.433044] (-) TimerEvent: {}
+[9.533972] (-) TimerEvent: {}
+[9.596194] (astra_camera_msgs) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/device_info__type_support.cpp.o\n'}
+[9.634128] (-) TimerEvent: {}
+[9.737857] (-) TimerEvent: {}
+[9.804702] (astra_camera_msgs) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_camera_info__functions.c.o\n'}
+[9.839476] (-) TimerEvent: {}
+[9.887883] (astra_camera_msgs) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/device_info__type_support.cpp.o\n'}
+[9.939604] (-) TimerEvent: {}
+[10.040247] (-) TimerEvent: {}
+[10.141454] (-) TimerEvent: {}
+[10.244442] (-) TimerEvent: {}
+[10.344966] (-) TimerEvent: {}
+[10.366551] (astra_camera_msgs) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_camera_params__functions.c.o\n'}
+[10.446640] (-) TimerEvent: {}
+[10.547400] (-) TimerEvent: {}
+[10.648076] (-) TimerEvent: {}
+[10.671363] (astra_camera_msgs) StdoutLine: {'line': b'[ 15%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/extrinsics__type_support.cpp.o\n'}
+[10.748599] (-) TimerEvent: {}
+[10.851735] (-) TimerEvent: {}
+[10.952471] (-) TimerEvent: {}
+[10.959740] (astra_camera_msgs) StdoutLine: {'line': b'[ 16%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/device_info__type_support.cpp.o\n'}
+[10.964484] (astra_camera_msgs) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_int32__functions.c.o\n'}
+[11.053155] (-) TimerEvent: {}
+[11.153650] (-) TimerEvent: {}
+[11.255481] (-) TimerEvent: {}
+[11.300431] (astra_camera_msgs) StdoutLine: {'line': b'[ 18%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/extrinsics__type_support.cpp.o\n'}
+[11.355661] (-) TimerEvent: {}
+[11.457497] (-) TimerEvent: {}
+[11.461057] (astra_camera_msgs) StdoutLine: {'line': b'[ 19%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/get_string__functions.c.o\n'}
+[11.557787] (-) TimerEvent: {}
+[11.641821] (astra_camera_msgs) StdoutLine: {'line': b'[ 20%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/msg/metadata__type_support.cpp.o\n'}
+[11.659007] (-) TimerEvent: {}
+[11.761639] (-) TimerEvent: {}
+[11.862865] (-) TimerEvent: {}
+[11.964544] (-) TimerEvent: {}
+[11.975518] (astra_camera_msgs) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_c.dir/rosidl_generator_c/astra_camera_msgs/srv/detail/set_int32__functions.c.o\n'}
+[12.066432] (-) TimerEvent: {}
+[12.167001] (-) TimerEvent: {}
+[12.268577] (-) TimerEvent: {}
+[12.369611] (-) TimerEvent: {}
+[12.471726] (-) TimerEvent: {}
+[12.534515] (astra_camera_msgs) StdoutLine: {'line': b'[ 22%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_device_info__type_support.cpp.o\n'}
+[12.572302] (-) TimerEvent: {}
+[12.621859] (astra_camera_msgs) StdoutLine: {'line': b'[ 23%] Linking C shared library libastra_camera_msgs__rosidl_generator_c.so\n'}
+[12.673938] (-) TimerEvent: {}
+[12.774331] (-) TimerEvent: {}
+[12.775122] (astra_camera_msgs) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/extrinsics__type_support.cpp.o\n'}
+[12.807229] (astra_camera_msgs) StdoutLine: {'line': b'[ 25%] Built target astra_camera_msgs__rosidl_generator_c\n'}
+[12.845885] (astra_camera_msgs) StdoutLine: {'line': b'[ 26%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/msg/detail/dds_fastrtps/metadata__type_support.cpp.o\n'}
+[12.876480] (-) TimerEvent: {}
+[12.977001] (-) TimerEvent: {}
+[12.980242] (astra_camera_msgs) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/msg/detail/metadata__type_support.cpp.o\n'}
+[13.077599] (-) TimerEvent: {}
+[13.179812] (-) TimerEvent: {}
+[13.280255] (-) TimerEvent: {}
+[13.380824] (-) TimerEvent: {}
+[13.439561] (astra_camera_msgs) StdoutLine: {'line': b'[ 28%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_camera_info__type_support.cpp.o\n'}
+[13.481474] (-) TimerEvent: {}
+[13.581794] (-) TimerEvent: {}
+[13.683426] (-) TimerEvent: {}
+[13.784920] (-) TimerEvent: {}
+[13.885234] (-) TimerEvent: {}
+[13.985580] (-) TimerEvent: {}
+[14.057935] (astra_camera_msgs) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_device_info__type_support.cpp.o\n'}
+[14.087492] (-) TimerEvent: {}
+[14.163663] (astra_camera_msgs) StdoutLine: {'line': b'[ 30%] Generating C type support for eProsima Fast-RTPS\n'}
+[14.188811] (-) TimerEvent: {}
+[14.289252] (-) TimerEvent: {}
+[14.357224] (astra_camera_msgs) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_camera_params__type_support.cpp.o\n'}
+[14.391193] (-) TimerEvent: {}
+[14.491730] (-) TimerEvent: {}
+[14.547716] (astra_camera_msgs) StdoutLine: {'line': b'[ 32%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_device_info__type_support.cpp.o\n'}
+[14.591873] (-) TimerEvent: {}
+[14.694329] (-) TimerEvent: {}
+[14.795238] (-) TimerEvent: {}
+[14.895650] (-) TimerEvent: {}
+[14.996046] (-) TimerEvent: {}
+[15.096445] (-) TimerEvent: {}
+[15.198042] (-) TimerEvent: {}
+[15.298493] (-) TimerEvent: {}
+[15.315473] (astra_camera_msgs) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_int32__type_support.cpp.o\n'}
+[15.398649] (-) TimerEvent: {}
+[15.500467] (astra_camera_msgs) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_camera_info__type_support.cpp.o\n'}
+[15.501196] (-) TimerEvent: {}
+[15.601477] (-) TimerEvent: {}
+[15.703125] (-) TimerEvent: {}
+[15.804632] (-) TimerEvent: {}
+[15.905044] (-) TimerEvent: {}
+[16.005486] (-) TimerEvent: {}
+[16.106014] (-) TimerEvent: {}
+[16.207687] (-) TimerEvent: {}
+[16.281983] (astra_camera_msgs) StdoutLine: {'line': b'[ 35%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_camera_info__type_support.cpp.o\n'}
+[16.300313] (astra_camera_msgs) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/get_string__type_support.cpp.o\n'}
+[16.308491] (-) TimerEvent: {}
+[16.408922] (-) TimerEvent: {}
+[16.510047] (-) TimerEvent: {}
+[16.611651] (-) TimerEvent: {}
+[16.712237] (-) TimerEvent: {}
+[16.774516] (astra_camera_msgs) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/device_info__type_support_c.cpp.o\n'}
+[16.813492] (-) TimerEvent: {}
+[16.916892] (-) TimerEvent: {}
+[16.965591] (astra_camera_msgs) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_camera_params__type_support.cpp.o\n'}
+[17.020573] (-) TimerEvent: {}
+[17.121206] (-) TimerEvent: {}
+[17.223421] (-) TimerEvent: {}
+[17.247436] (astra_camera_msgs) StdoutLine: {'line': b'[ 39%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/astra_camera_msgs/srv/set_int32__type_support.cpp.o\n'}
+[17.323951] (-) TimerEvent: {}
+[17.424671] (-) TimerEvent: {}
+[17.525950] (-) TimerEvent: {}
+[17.627489] (-) TimerEvent: {}
+[17.722283] (astra_camera_msgs) StdoutLine: {'line': b'[ 40%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_camera_params__type_support.cpp.o\n'}
+[17.727771] (-) TimerEvent: {}
+[17.829060] (-) TimerEvent: {}
+[17.930166] (-) TimerEvent: {}
+[18.032319] (-) TimerEvent: {}
+[18.120154] (astra_camera_msgs) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/extrinsics__type_support_c.cpp.o\n'}
+[18.132639] (-) TimerEvent: {}
+[18.202083] (astra_camera_msgs) StdoutLine: {'line': b'[ 42%] Linking CXX shared library libastra_camera_msgs__rosidl_typesupport_cpp.so\n'}
+[18.232877] (-) TimerEvent: {}
+[18.333756] (-) TimerEvent: {}
+[18.395753] (astra_camera_msgs) StdoutLine: {'line': b'[ 42%] Built target astra_camera_msgs__rosidl_typesupport_cpp\n'}
+[18.431872] (astra_camera_msgs) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/msg/detail/metadata__type_support_c.cpp.o\n'}
+[18.434791] (-) TimerEvent: {}
+[18.439544] (astra_camera_msgs) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_int32__type_support.cpp.o\n'}
+[18.535790] (-) TimerEvent: {}
+[18.636539] (-) TimerEvent: {}
+[18.738683] (-) TimerEvent: {}
+[18.838955] (-) TimerEvent: {}
+[18.939227] (-) TimerEvent: {}
+[19.039804] (-) TimerEvent: {}
+[19.140347] (-) TimerEvent: {}
+[19.206509] (astra_camera_msgs) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_int32__type_support.cpp.o\n'}
+[19.242558] (-) TimerEvent: {}
+[19.343081] (-) TimerEvent: {}
+[19.450187] (-) TimerEvent: {}
+[19.507490] (astra_camera_msgs) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_device_info__type_support_c.cpp.o\n'}
+[19.550483] (-) TimerEvent: {}
+[19.653388] (-) TimerEvent: {}
+[19.753725] (-) TimerEvent: {}
+[19.854767] (-) TimerEvent: {}
+[19.955218] (-) TimerEvent: {}
+[20.037805] (astra_camera_msgs) StdoutLine: {'line': b'[ 47%] Generating C introspection for ROS interfaces\n'}
+[20.055366] (-) TimerEvent: {}
+[20.156576] (-) TimerEvent: {}
+[20.198521] (astra_camera_msgs) StdoutLine: {'line': b'[ 48%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/get_string__type_support.cpp.o\n'}
+[20.258255] (-) TimerEvent: {}
+[20.360072] (-) TimerEvent: {}
+[20.460495] (-) TimerEvent: {}
+[20.561079] (-) TimerEvent: {}
+[20.616395] (astra_camera_msgs) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/get_string__type_support.cpp.o\n'}
+[20.661227] (-) TimerEvent: {}
+[20.761838] (-) TimerEvent: {}
+[20.862942] (-) TimerEvent: {}
+[20.933780] (astra_camera_msgs) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_camera_info__type_support_c.cpp.o\n'}
+[20.963114] (-) TimerEvent: {}
+[21.065234] (-) TimerEvent: {}
+[21.165660] (-) TimerEvent: {}
+[21.268078] (-) TimerEvent: {}
+[21.368844] (-) TimerEvent: {}
+[21.469473] (-) TimerEvent: {}
+[21.570918] (-) TimerEvent: {}
+[21.673694] (-) TimerEvent: {}
+[21.775510] (-) TimerEvent: {}
+[21.851938] (astra_camera_msgs) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/astra_camera_msgs/srv/detail/set_int32__type_support.cpp.o\n'}
+[21.876006] (-) TimerEvent: {}
+[21.976386] (-) TimerEvent: {}
+[22.077355] (-) TimerEvent: {}
+[22.097029] (astra_camera_msgs) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/astra_camera_msgs/srv/detail/dds_fastrtps/set_int32__type_support.cpp.o\n'}
+[22.177469] (-) TimerEvent: {}
+[22.258217] (astra_camera_msgs) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_camera_params__type_support_c.cpp.o\n'}
+[22.278697] (-) TimerEvent: {}
+[22.380150] (-) TimerEvent: {}
+[22.480622] (-) TimerEvent: {}
+[22.581066] (-) TimerEvent: {}
+[22.682914] (-) TimerEvent: {}
+[22.773102] (astra_camera_msgs) StdoutLine: {'line': b'[ 55%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/device_info__type_support.c.o\n'}
+[22.783926] (-) TimerEvent: {}
+[22.885045] (-) TimerEvent: {}
+[22.958729] (astra_camera_msgs) StdoutLine: {'line': b'[ 56%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/extrinsics__type_support.c.o\n'}
+[22.987497] (-) TimerEvent: {}
+[23.087807] (-) TimerEvent: {}
+[23.182943] (astra_camera_msgs) StdoutLine: {'line': b'[ 57%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/msg/detail/metadata__type_support.c.o\n'}
+[23.187957] (-) TimerEvent: {}
+[23.290494] (-) TimerEvent: {}
+[23.293400] (astra_camera_msgs) StdoutLine: {'line': b'[ 58%] Linking CXX shared library libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[23.374160] (astra_camera_msgs) StdoutLine: {'line': b'[ 59%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_device_info__type_support.c.o\n'}
+[23.390644] (-) TimerEvent: {}
+[23.483207] (astra_camera_msgs) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_int32__type_support_c.cpp.o\n'}
+[23.491886] (-) TimerEvent: {}
+[23.593953] (-) TimerEvent: {}
+[23.636192] (astra_camera_msgs) StdoutLine: {'line': b'[ 61%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_camera_info__type_support.c.o\n'}
+[23.657149] (astra_camera_msgs) StdoutLine: {'line': b'[ 61%] Built target astra_camera_msgs__rosidl_typesupport_introspection_cpp\n'}
+[23.693189] (astra_camera_msgs) StdoutLine: {'line': b'[ 62%] Generating C type support dispatch for ROS interfaces\n'}
+[23.694043] (-) TimerEvent: {}
+[23.727528] (astra_camera_msgs) StdoutLine: {'line': b'[ 63%] Linking CXX shared library libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[23.794281] (-) TimerEvent: {}
+[23.836276] (astra_camera_msgs) StdoutLine: {'line': b'[ 64%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_camera_params__type_support.c.o\n'}
+[23.896468] (-) TimerEvent: {}
+[23.998752] (-) TimerEvent: {}
+[24.059791] (astra_camera_msgs) StdoutLine: {'line': b'[ 64%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[24.086248] (astra_camera_msgs) StdoutLine: {'line': b'[ 65%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_int32__type_support.c.o\n'}
+[24.098874] (-) TimerEvent: {}
+[24.170736] (astra_camera_msgs) StdoutLine: {'line': b'[ 66%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/get_string__type_support.c.o\n'}
+[24.199003] (-) TimerEvent: {}
+[24.238530] (astra_camera_msgs) StdoutLine: {'line': b'[ 67%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/astra_camera_msgs/srv/detail/set_int32__type_support.c.o\n'}
+[24.299144] (-) TimerEvent: {}
+[24.320269] (astra_camera_msgs) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/get_string__type_support_c.cpp.o\n'}
+[24.394165] (astra_camera_msgs) StdoutLine: {'line': b'[ 69%] Linking C shared library libastra_camera_msgs__rosidl_typesupport_introspection_c.so\n'}
+[24.400089] (-) TimerEvent: {}
+[24.500523] (-) TimerEvent: {}
+[24.514231] (astra_camera_msgs) StdoutLine: {'line': b'[ 69%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c\n'}
+[24.548795] (astra_camera_msgs) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/astra_camera_msgs/srv/detail/set_int32__type_support_c.cpp.o\n'}
+[24.602711] (-) TimerEvent: {}
+[24.703304] (-) TimerEvent: {}
+[24.804962] (-) TimerEvent: {}
+[24.905996] (-) TimerEvent: {}
+[25.007103] (-) TimerEvent: {}
+[25.108069] (-) TimerEvent: {}
+[25.208579] (-) TimerEvent: {}
+[25.311033] (-) TimerEvent: {}
+[25.391271] (astra_camera_msgs) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/extrinsics__type_support.cpp.o\n'}
+[25.397201] (astra_camera_msgs) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/device_info__type_support.cpp.o\n'}
+[25.411163] (-) TimerEvent: {}
+[25.507077] (astra_camera_msgs) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/msg/metadata__type_support.cpp.o\n'}
+[25.513530] (-) TimerEvent: {}
+[25.535716] (astra_camera_msgs) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_device_info__type_support.cpp.o\n'}
+[25.540452] (astra_camera_msgs) StdoutLine: {'line': b'[ 76%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_camera_info__type_support.cpp.o\n'}
+[25.610195] (astra_camera_msgs) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_camera_params__type_support.cpp.o\n'}
+[25.613627] (-) TimerEvent: {}
+[25.661830] (astra_camera_msgs) StdoutLine: {'line': b'[ 79%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_int32__type_support.cpp.o\n'}
+[25.666472] (astra_camera_msgs) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/get_string__type_support.cpp.o\n'}
+[25.714461] (-) TimerEvent: {}
+[25.750202] (astra_camera_msgs) StdoutLine: {'line': b'[ 80%] Building CXX object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/astra_camera_msgs/srv/set_int32__type_support.cpp.o\n'}
+[25.814626] (-) TimerEvent: {}
+[25.850794] (astra_camera_msgs) StdoutLine: {'line': b'[ 81%] Linking CXX shared library libastra_camera_msgs__rosidl_typesupport_c.so\n'}
+[25.909887] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Linking CXX shared library libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[25.915507] (-) TimerEvent: {}
+[25.989855] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Built target astra_camera_msgs__rosidl_typesupport_c\n'}
+[26.015058] (-) TimerEvent: {}
+[26.115448] (-) TimerEvent: {}
+[26.143780] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c\n'}
+[26.190288] (astra_camera_msgs) StdoutLine: {'line': b'[ 82%] Built target astra_camera_msgs\n'}
+[26.215641] (-) TimerEvent: {}
+[26.261013] (astra_camera_msgs) StdoutLine: {'line': b'[ 83%] Generating Python code for ROS interfaces\n'}
+[26.315733] (-) TimerEvent: {}
+[26.415980] (-) TimerEvent: {}
+[26.516213] (-) TimerEvent: {}
+[26.616475] (-) TimerEvent: {}
+[26.716724] (-) TimerEvent: {}
+[26.816999] (-) TimerEvent: {}
+[26.917270] (-) TimerEvent: {}
+[27.017545] (-) TimerEvent: {}
+[27.117858] (-) TimerEvent: {}
+[27.218153] (-) TimerEvent: {}
+[27.319578] (-) TimerEvent: {}
+[27.419927] (-) TimerEvent: {}
+[27.520343] (-) TimerEvent: {}
+[27.620750] (-) TimerEvent: {}
+[27.721608] (-) TimerEvent: {}
+[27.822200] (-) TimerEvent: {}
+[27.922629] (-) TimerEvent: {}
+[28.023127] (-) TimerEvent: {}
+[28.123557] (-) TimerEvent: {}
+[28.224682] (-) TimerEvent: {}
+[28.325641] (-) TimerEvent: {}
+[28.426149] (-) TimerEvent: {}
+[28.526810] (-) TimerEvent: {}
+[28.627450] (-) TimerEvent: {}
+[28.728708] (-) TimerEvent: {}
+[28.829307] (-) TimerEvent: {}
+[28.844818] (astra_camera_msgs) StdoutLine: {'line': b'[ 83%] Built target astra_camera_msgs__py\n'}
+[28.896875] (astra_camera_msgs) StdoutLine: {'line': b'[ 84%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_device_info_s.c.o\n'}
+[28.897416] (astra_camera_msgs) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_metadata_s.c.o\n'}
+[28.903399] (astra_camera_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_device_info_s.c.o\n'}
+[28.905947] (astra_camera_msgs) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/msg/_extrinsics_s.c.o\n'}
+[28.932573] (-) TimerEvent: {}
+[29.034644] (-) TimerEvent: {}
+[29.135210] (-) TimerEvent: {}
+[29.236061] (-) TimerEvent: {}
+[29.244516] (astra_camera_msgs) StdoutLine: {'line': b'[ 88%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_camera_info_s.c.o\n'}
+[29.328407] (astra_camera_msgs) StdoutLine: {'line': b'[ 89%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_camera_params_s.c.o\n'}
+[29.336386] (-) TimerEvent: {}
+[29.337011] (astra_camera_msgs) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_int32_s.c.o\n'}
+[29.417967] (astra_camera_msgs) StdoutLine: {'line': b'[ 91%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_get_string_s.c.o\n'}
+[29.436503] (-) TimerEvent: {}
+[29.537112] (-) TimerEvent: {}
+[29.637448] (-) TimerEvent: {}
+[29.642026] (astra_camera_msgs) StdoutLine: {'line': b'[ 92%] Building C object CMakeFiles/astra_camera_msgs__rosidl_generator_py.dir/rosidl_generator_py/astra_camera_msgs/srv/_set_int32_s.c.o\n'}
+[29.737717] (-) TimerEvent: {}
+[29.838852] (-) TimerEvent: {}
+[29.939465] (-) TimerEvent: {}
+[29.995759] (astra_camera_msgs) StdoutLine: {'line': b'[ 93%] Linking C shared library rosidl_generator_py/astra_camera_msgs/libastra_camera_msgs__rosidl_generator_py.so\n'}
+[30.039759] (-) TimerEvent: {}
+[30.140303] (-) TimerEvent: {}
+[30.154639] (astra_camera_msgs) StdoutLine: {'line': b'[ 93%] Built target astra_camera_msgs__rosidl_generator_py\n'}
+[30.213484] (astra_camera_msgs) StdoutLine: {'line': b'[ 94%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_c.c.o\n'}
+[30.213844] (astra_camera_msgs) StdoutLine: {'line': b'[ 95%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[30.214147] (astra_camera_msgs) StdoutLine: {'line': b'[ 96%] Building C object CMakeFiles/astra_camera_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[30.241597] (-) TimerEvent: {}
+[30.342083] (-) TimerEvent: {}
+[30.443648] (-) TimerEvent: {}
+[30.545132] (-) TimerEvent: {}
+[30.645889] (-) TimerEvent: {}
+[30.747899] (-) TimerEvent: {}
+[30.848476] (-) TimerEvent: {}
+[30.944742] (astra_camera_msgs) StdoutLine: {'line': b'[ 97%] Linking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[30.948511] (-) TimerEvent: {}
+[30.967144] (astra_camera_msgs) StdoutLine: {'line': b'[ 98%] Linking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[31.005140] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Linking C shared library rosidl_generator_py/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[31.053954] (-) TimerEvent: {}
+[31.157730] (-) TimerEvent: {}
+[31.213916] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Built target astra_camera_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[31.239496] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Built target astra_camera_msgs__rosidl_typesupport_c__pyext\n'}
+[31.257985] (-) TimerEvent: {}
+[31.270989] (astra_camera_msgs) StdoutLine: {'line': b'[100%] Built target astra_camera_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[31.307034] (astra_camera_msgs) CommandEnded: {'returncode': 0}
+[31.308461] (astra_camera_msgs) JobProgress: {'identifier': 'astra_camera_msgs', 'progress': 'install'}
+[31.309016] (astra_camera_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/astra_camera_msgs'], 'cwd': '/root/ros2_ws/build/astra_camera_msgs', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[31.333060] (astra_camera_msgs) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[31.334473] (astra_camera_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[31.335624] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/astra_camera_msgs\n'}
+[31.358123] (-) TimerEvent: {}
+[31.364530] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__functions.h\n'}
+[31.384241] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.h\n'}
+[31.412365] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.h\n'}
+[31.438511] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__functions.h\n'}
+[31.458446] (-) TimerEvent: {}
+[31.464787] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.h\n'}
+[31.487807] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.h\n'}
+[31.512609] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__functions.h\n'}
+[31.535937] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.h\n'}
+[31.557662] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.h\n'}
+[31.558446] (-) TimerEvent: {}
+[31.587264] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.h\n'}
+[31.611230] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.h\n'}
+[31.633940] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.h\n'}
+[31.652504] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[31.658729] (-) TimerEvent: {}
+[31.678103] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__functions.h\n'}
+[31.696223] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.h\n'}
+[31.717215] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.h\n'}
+[31.742651] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__functions.h\n'}
+[31.758829] (-) TimerEvent: {}
+[31.767656] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.h\n'}
+[31.786208] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.h\n'}
+[31.815408] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__functions.h\n'}
+[31.843958] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.h\n'}
+[31.859268] (-) TimerEvent: {}
+[31.874737] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.h\n'}
+[31.899511] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__functions.h\n'}
+[31.925552] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.h\n'}
+[31.951582] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.h\n'}
+[31.959386] (-) TimerEvent: {}
+[31.980889] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__functions.h\n'}
+[32.008842] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.h\n'}
+[32.025274] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.h\n'}
+[32.052640] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__functions.h\n'}
+[32.059479] (-) TimerEvent: {}
+[32.079335] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.h\n'}
+[32.103355] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.h\n'}
+[32.121840] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.h\n'}
+[32.144395] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.h\n'}
+[32.159640] (-) TimerEvent: {}
+[32.160757] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.h\n'}
+[32.187648] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.h\n'}
+[32.210829] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.h\n'}
+[32.228225] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.h\n'}
+[32.252126] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.sh\n'}
+[32.259737] (-) TimerEvent: {}
+[32.279044] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/library_path.dsv\n'}
+[32.305697] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_c.h\n'}
+[32.325134] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h\n'}
+[32.350041] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h\n'}
+[32.359857] (-) TimerEvent: {}
+[32.373622] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[32.389012] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_c.h\n'}
+[32.415463] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_c.h\n'}
+[32.440262] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_c.h\n'}
+[32.460175] (-) TimerEvent: {}
+[32.463639] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[32.484334] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_c.h\n'}
+[32.503149] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_c.h\n'}
+[32.524992] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_c.h\n'}
+[32.547206] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h\n'}
+[32.560246] (-) TimerEvent: {}
+[32.566776] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h\n'}
+[32.587619] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[32.610319] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_c.h\n'}
+[32.627056] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_c.h\n'}
+[32.651923] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_c.h\n'}
+[32.660397] (-) TimerEvent: {}
+[32.674310] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_c.h\n'}
+[32.693083] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_c.h\n'}
+[32.719525] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_c.h\n'}
+[32.746086] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__builder.hpp\n'}
+[32.760508] (-) TimerEvent: {}
+[32.762518] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__struct.hpp\n'}
+[32.785397] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__traits.hpp\n'}
+[32.802603] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__type_support.hpp\n'}
+[32.825100] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__builder.hpp\n'}
+[32.849453] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__struct.hpp\n'}
+[32.860624] (-) TimerEvent: {}
+[32.868773] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__traits.hpp\n'}
+[32.894700] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__type_support.hpp\n'}
+[32.924618] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__builder.hpp\n'}
+[32.951406] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__struct.hpp\n'}
+[32.960726] (-) TimerEvent: {}
+[32.968275] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__traits.hpp\n'}
+[32.992054] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__type_support.hpp\n'}
+[33.016420] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/device_info.hpp\n'}
+[33.038315] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/extrinsics.hpp\n'}
+[33.060862] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/metadata.hpp\n'}
+[33.061144] (-) TimerEvent: {}
+[33.083255] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[33.099988] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__builder.hpp\n'}
+[33.122082] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__struct.hpp\n'}
+[33.138873] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__traits.hpp\n'}
+[33.160799] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__type_support.hpp\n'}
+[33.161156] (-) TimerEvent: {}
+[33.183093] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__builder.hpp\n'}
+[33.205174] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__struct.hpp\n'}
+[33.229684] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__traits.hpp\n'}
+[33.256921] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__type_support.hpp\n'}
+[33.261308] (-) TimerEvent: {}
+[33.273689] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__builder.hpp\n'}
+[33.299395] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__struct.hpp\n'}
+[33.324170] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__traits.hpp\n'}
+[33.349524] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__type_support.hpp\n'}
+[33.361482] (-) TimerEvent: {}
+[33.366821] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__builder.hpp\n'}
+[33.393267] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__struct.hpp\n'}
+[33.416848] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__traits.hpp\n'}
+[33.435503] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__type_support.hpp\n'}
+[33.460649] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__builder.hpp\n'}
+[33.461568] (-) TimerEvent: {}
+[33.483093] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__struct.hpp\n'}
+[33.504220] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__traits.hpp\n'}
+[33.528266] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__type_support.hpp\n'}
+[33.551941] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__builder.hpp\n'}
+[33.561729] (-) TimerEvent: {}
+[33.572977] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__struct.hpp\n'}
+[33.599096] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__traits.hpp\n'}
+[33.622068] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__type_support.hpp\n'}
+[33.643586] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_info.hpp\n'}
+[33.661938] (-) TimerEvent: {}
+[33.669950] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_camera_params.hpp\n'}
+[33.695760] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_device_info.hpp\n'}
+[33.718861] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_int32.hpp\n'}
+[33.740638] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/get_string.hpp\n'}
+[33.762125] (-) TimerEvent: {}
+[33.768068] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/set_int32.hpp\n'}
+[33.792845] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.813766] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.839259] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.862300] (-) TimerEvent: {}
+[33.866054] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[33.893037] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.911916] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.937967] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.961712] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.962358] (-) TimerEvent: {}
+[33.983812] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[34.005132] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[34.029793] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/device_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.049160] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.062695] (-) TimerEvent: {}
+[34.073138] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.096417] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.117812] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_camera_params__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.141130] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_device_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.162876] (-) TimerEvent: {}
+[34.169602] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.192729] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/get_string__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.209926] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/include/astra_camera_msgs/astra_camera_msgs/srv/detail/set_int32__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.235758] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.sh\n'}
+[34.255453] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/pythonpath.dsv\n'}
+[34.262983] (-) TimerEvent: {}
+[34.274698] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/PKG-INFO\n'}
+[34.299522] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[34.322098] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[34.341693] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs-1.0.1-py3.10.egg-info/top_level.txt\n'}
+[34.363119] (-) TimerEvent: {}
+[34.367707] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/__init__.py\n'}
+[34.384015] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[34.408338] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[34.432883] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/_astra_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[34.451785] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[34.463316] (-) TimerEvent: {}
+[34.475837] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[34.501230] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[34.521193] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/libastra_camera_msgs__rosidl_generator_py.so\n'}
+[34.544424] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/__init__.py\n'}
+[34.563464] (-) TimerEvent: {}
+[34.567869] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info.py\n'}
+[34.586987] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info_s.c\n'}
+[34.609246] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics.py\n'}
+[34.634704] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics_s.c\n'}
+[34.657053] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata.py\n'}
+[34.663720] (-) TimerEvent: {}
+[34.678135] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata_s.c\n'}
+[34.709533] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/__init__.py\n'}
+[34.749809] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info.py\n'}
+[34.764029] (-) TimerEvent: {}
+[34.776556] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info_s.c\n'}
+[34.802151] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params.py\n'}
+[34.827553] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params_s.c\n'}
+[34.849363] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info.py\n'}
+[34.864483] (-) TimerEvent: {}
+[34.879842] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info_s.c\n'}
+[34.904962] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32.py\n'}
+[34.922029] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32_s.c\n'}
+[34.948380] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string.py\n'}
+[34.964551] (-) TimerEvent: {}
+[34.973744] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string_s.c\n'}
+[34.995335] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32.py\n'}
+[35.017001] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32_s.c\n'}
+[35.041686] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[35.043244] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[35.043812] (astra_camera_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/astra_camera_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[35.043999] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/rust_packages/astra_camera_msgs\n'}
+[35.064816] (-) TimerEvent: {}
+[35.068978] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/Cargo.toml\n'}
+[35.085046] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/build.rs\n'}
+[35.109998] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/lib.rs\n'}
+[35.130748] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/msg.rs\n'}
+[35.156769] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/msg/rmw.rs\n'}
+[35.165155] (-) TimerEvent: {}
+[35.179265] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/srv.rs\n'}
+[35.201924] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/rust/src/srv/rmw.rs\n'}
+[35.220739] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.idl\n'}
+[35.247713] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.idl\n'}
+[35.265276] (-) TimerEvent: {}
+[35.273471] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.idl\n'}
+[35.293682] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.idl\n'}
+[35.315817] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.idl\n'}
+[35.337834] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.idl\n'}
+[35.357323] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.idl\n'}
+[35.366437] (-) TimerEvent: {}
+[35.387727] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.idl\n'}
+[35.416061] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.idl\n'}
+[35.441533] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/DeviceInfo.msg\n'}
+[35.457408] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Extrinsics.msg\n'}
+[35.466778] (-) TimerEvent: {}
+[35.483991] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/msg/Metadata.msg\n'}
+[35.504106] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo.srv\n'}
+[35.525257] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Request.msg\n'}
+[35.551366] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetDeviceInfo_Response.msg\n'}
+[35.566995] (-) TimerEvent: {}
+[35.576717] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo.srv\n'}
+[35.599304] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Request.msg\n'}
+[35.622036] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraInfo_Response.msg\n'}
+[35.643985] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams.srv\n'}
+[35.660715] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Request.msg\n'}
+[35.667263] (-) TimerEvent: {}
+[35.683472] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetCameraParams_Response.msg\n'}
+[35.703419] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32.srv\n'}
+[35.724929] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Request.msg\n'}
+[35.747865] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetInt32_Response.msg\n'}
+[35.766820] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString.srv\n'}
+[35.767453] (-) TimerEvent: {}
+[35.788144] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Request.msg\n'}
+[35.808781] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/GetString_Response.msg\n'}
+[35.826952] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32.srv\n'}
+[35.850178] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Request.msg\n'}
+[35.866848] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/srv/SetInt32_Response.msg\n'}
+[35.867461] (-) TimerEvent: {}
+[35.887312] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/package_run_dependencies/astra_camera_msgs\n'}
+[35.910149] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/parent_prefix_path/astra_camera_msgs\n'}
+[35.932894] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.sh\n'}
+[35.954586] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/ament_prefix_path.dsv\n'}
+[35.967632] (-) TimerEvent: {}
+[35.977342] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.sh\n'}
+[35.996602] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/environment/path.dsv\n'}
+[36.021339] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.bash\n'}
+[36.046389] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.sh\n'}
+[36.067132] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.zsh\n'}
+[36.067680] (-) TimerEvent: {}
+[36.093482] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/local_setup.dsv\n'}
+[36.119722] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/package.dsv\n'}
+[36.137979] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/ament_index/resource_index/packages/astra_camera_msgs\n'}
+[36.161533] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[36.167806] (-) TimerEvent: {}
+[36.185785] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[36.205729] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[36.227806] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[36.253775] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[36.268196] (-) TimerEvent: {}
+[36.279529] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[36.295857] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[36.320387] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[36.339619] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig.cmake\n'}
+[36.363340] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgsConfig-version.cmake\n'}
+[36.368220] (-) TimerEvent: {}
+[36.391022] (astra_camera_msgs) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/package.xml\n'}
+[36.416744] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_c.so\n'}
+[36.417879] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_c.so" to ""\n'}
+[36.418443] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[36.419573] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[36.419981] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_c.so\n'}
+[36.421238] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[36.421740] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_c.so\n'}
+[36.422473] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_c.so" to ""\n'}
+[36.422970] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[36.423914] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[36.424360] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[36.425514] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[36.425901] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_cpp.so\n'}
+[36.426658] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[36.468401] (-) TimerEvent: {}
+[36.529507] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs'...\n"}
+[36.530338] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/__init__.py'...\n"}
+[36.530693] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg'...\n"}
+[36.530914] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/__init__.py'...\n"}
+[36.531107] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_device_info.py'...\n"}
+[36.531287] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_extrinsics.py'...\n"}
+[36.531520] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/msg/_metadata.py'...\n"}
+[36.531716] (astra_camera_msgs) StdoutLine: {'line': b"Listing '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv'...\n"}
+[36.531868] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/__init__.py'...\n"}
+[36.531969] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_info.py'...\n"}
+[36.532081] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_camera_params.py'...\n"}
+[36.532227] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_device_info.py'...\n"}
+[36.532317] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_int32.py'...\n"}
+[36.532435] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_get_string.py'...\n"}
+[36.532542] (astra_camera_msgs) StdoutLine: {'line': b"Compiling '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages/astra_camera_msgs/srv/_set_int32.py'...\n"}
+[36.552316] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_py.so\n'}
+[36.553489] (astra_camera_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/ros2_ws/install/astra_camera_msgs/lib/libastra_camera_msgs__rosidl_generator_py.so" to ""\n'}
+[36.554967] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport.cmake\n'}
+[36.556063] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cExport-release.cmake\n'}
+[36.556915] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[36.557832] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[36.558813] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[36.560006] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[36.561432] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport.cmake\n'}
+[36.561860] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cExport-release.cmake\n'}
+[36.562113] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_cppExport.cmake\n'}
+[36.562356] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[36.562650] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[36.562949] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[36.563141] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[36.563295] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[36.563521] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/astra_camera_msgs__rosidl_typesupport_cppExport-release.cmake\n'}
+[36.563833] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport.cmake\n'}
+[36.564139] (astra_camera_msgs) StdoutLine: {'line': b'-- Installing: /root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake/export_astra_camera_msgs__rosidl_generator_pyExport-release.cmake\n'}
+[36.566652] (astra_camera_msgs) CommandEnded: {'returncode': 0}
+[36.568457] (-) TimerEvent: {}
+[36.614064] (astra_camera_msgs) JobEnded: {'identifier': 'astra_camera_msgs', 'rc': 0}
+[36.621953] (astra_camera) JobStarted: {'identifier': 'astra_camera'}
+[36.632387] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'cmake'}
+[36.633248] (astra_camera) Command: {'cmd': ['/usr/bin/cmake', '/root/ros2_ws/src/ros2_astra_camera/astra_camera', '-DCMAKE_BUILD_TYPE=Release', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/astra_camera'], 'cwd': '/root/ros2_ws/build/astra_camera', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[36.668630] (-) TimerEvent: {}
+[36.769107] (-) TimerEvent: {}
+[36.770070] (astra_camera) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[36.869258] (-) TimerEvent: {}
+[36.923519] (astra_camera) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[36.939255] (astra_camera) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[36.969385] (-) TimerEvent: {}
+[37.069680] (-) TimerEvent: {}
+[37.119822] (astra_camera) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[37.137039] (astra_camera) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[37.139854] (astra_camera) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[37.140559] (astra_camera) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[37.148547] (astra_camera) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[37.169798] (-) TimerEvent: {}
+[37.270178] (-) TimerEvent: {}
+[37.350438] (astra_camera) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[37.367904] (astra_camera) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[37.369341] (astra_camera) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[37.370287] (-) TimerEvent: {}
+[37.371869] (astra_camera) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[37.376822] (astra_camera) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[37.470516] (-) TimerEvent: {}
+[37.570877] (-) TimerEvent: {}
+[37.671197] (-) TimerEvent: {}
+[37.698484] (astra_camera) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[37.771359] (-) TimerEvent: {}
+[37.858154] (astra_camera) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[37.871481] (-) TimerEvent: {}
+[37.971297] (astra_camera) StdoutLine: {'line': b'-- Found ament_index_cpp: 1.4.1 (/opt/ros/humble/share/ament_index_cpp/cmake)\n'}
+[37.971973] (-) TimerEvent: {}
+[37.974660] (astra_camera) StdoutLine: {'line': b'-- Found astra_camera_msgs: 1.0.1 (/root/ros2_ws/install/astra_camera_msgs/share/astra_camera_msgs/cmake)\n'}
+[38.050806] (astra_camera) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[38.066564] (astra_camera) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[38.072209] (-) TimerEvent: {}
+[38.091300] (astra_camera) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[38.118273] (astra_camera) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[38.151320] (astra_camera) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[38.172291] (-) TimerEvent: {}
+[38.275626] (-) TimerEvent: {}
+[38.316826] (astra_camera) StdoutLine: {'line': b'-- Found camera_info_manager: 3.1.13 (/opt/ros/humble/share/camera_info_manager/cmake)\n'}
+[38.375815] (-) TimerEvent: {}
+[38.476301] (astra_camera) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[38.476668] (-) TimerEvent: {}
+[38.484357] (astra_camera) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[38.576797] (-) TimerEvent: {}
+[38.677180] (-) TimerEvent: {}
+[38.745312] (astra_camera) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[38.777290] (-) TimerEvent: {}
+[38.816059] (astra_camera) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[38.877579] (-) TimerEvent: {}
+[38.923740] (astra_camera) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[38.968014] (astra_camera) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[38.977653] (-) TimerEvent: {}
+[39.077993] (-) TimerEvent: {}
+[39.156245] (astra_camera) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[39.158831] (astra_camera) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[39.179198] (-) TimerEvent: {}
+[39.279467] (-) TimerEvent: {}
+[39.351747] (astra_camera) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[39.352822] (astra_camera) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[39.379619] (-) TimerEvent: {}
+[39.480062] (-) TimerEvent: {}
+[39.513032] (astra_camera) StdoutLine: {'line': b'-- Found class_loader: 2.2.0 (/opt/ros/humble/share/class_loader/cmake)\n'}
+[39.542741] (astra_camera) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[39.580257] (-) TimerEvent: {}
+[39.587682] (astra_camera) StdoutLine: {'line': b'-- Found message_filters: 4.3.19 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[39.624498] (astra_camera) StdoutLine: {'line': b'-- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)\n'}
+[39.633253] (astra_camera) StdoutLine: {'line': b'-- Found image_publisher: 3.0.9 (/opt/ros/humble/share/image_publisher/cmake)\n'}
+[39.680550] (-) TimerEvent: {}
+[39.781019] (-) TimerEvent: {}
+[39.810324] (astra_camera) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[39.828767] (astra_camera) StdoutLine: {'line': b'-- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[39.881131] (-) TimerEvent: {}
+[39.887617] (astra_camera) StdoutLine: {'line': b'-- Found tf2: 0.25.22 (/opt/ros/humble/share/tf2/cmake)\n'}
+[39.897897] (astra_camera) StdoutLine: {'line': b'-- Found tf2_eigen: 0.25.24 (/opt/ros/humble/share/tf2_eigen/cmake)\n'}
+[39.981257] (-) TimerEvent: {}
+[40.046957] (astra_camera) StdoutLine: {'line': b'-- Found tf2_sensor_msgs: 0.25.22 (/opt/ros/humble/share/tf2_sensor_msgs/cmake)\n'}
+[40.065455] (astra_camera) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[40.066383] (astra_camera) StdoutLine: {'line': b"-- Checking for one of the modules 'libuvc'\n"}
+[40.081382] (-) TimerEvent: {}
+[40.159503] (astra_camera) StdoutLine: {'line': b"-- Checking for one of the modules 'libglog'\n"}
+[40.181460] (-) TimerEvent: {}
+[40.262996] (astra_camera) StdoutLine: {'line': b'-- ORRBEC Machine : aarch64\n'}
+[40.263268] (astra_camera) StdoutLine: {'line': b'\n'}
+[40.263365] (astra_camera) StdoutLine: {'line': b'-- ORRBEC Machine Bits : 64\n'}
+[40.263479] (astra_camera) StdoutLine: {'line': b'\n'}
+[40.263557] (astra_camera) StdoutLine: {'line': b'-- ORRBEC : arm64\n'}
+[40.281534] (-) TimerEvent: {}
+[40.333936] (astra_camera) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[40.381659] (-) TimerEvent: {}
+[40.444979] (astra_camera) StdoutLine: {'line': b'-- Configuring done\n'}
+[40.481751] (-) TimerEvent: {}
+[40.581951] (-) TimerEvent: {}
+[40.614689] (astra_camera) StdoutLine: {'line': b'-- Generating done\n'}
+[40.642120] (astra_camera) StdoutLine: {'line': b'-- Build files have been written to: /root/ros2_ws/build/astra_camera\n'}
+[40.664348] (astra_camera) CommandEnded: {'returncode': 0}
+[40.665161] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'build'}
+[40.665700] (astra_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/ros2_ws/build/astra_camera', '--', '-j4', '-l4'], 'cwd': '/root/ros2_ws/build/astra_camera', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[40.682040] (-) TimerEvent: {}
+[40.760621] (astra_camera) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/astra_camera.dir/src/dynamic_params.cpp.o\n'}
+[40.761474] (astra_camera) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/astra_camera.dir/src/ob_context.cpp.o\n'}
+[40.761925] (astra_camera) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/astra_camera.dir/src/point_cloud_proc/point_cloud_xyz.cpp.o\n'}
+[40.762274] (astra_camera) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/astra_camera.dir/src/point_cloud_proc/point_cloud_xyzrgb.cpp.o\n'}
+[40.782205] (-) TimerEvent: {}
+[40.883163] (-) TimerEvent: {}
+[40.986614] (-) TimerEvent: {}
+[41.087004] (-) TimerEvent: {}
+[41.187413] (-) TimerEvent: {}
+[41.287816] (-) TimerEvent: {}
+[41.388219] (-) TimerEvent: {}
+[41.488638] (-) TimerEvent: {}
+[41.589200] (-) TimerEvent: {}
+[41.689690] (-) TimerEvent: {}
+[41.790131] (-) TimerEvent: {}
+[41.890583] (-) TimerEvent: {}
+[41.991042] (-) TimerEvent: {}
+[42.092529] (-) TimerEvent: {}
+[42.192982] (-) TimerEvent: {}
+[42.293456] (-) TimerEvent: {}
+[42.393899] (-) TimerEvent: {}
+[42.496659] (-) TimerEvent: {}
+[42.597094] (-) TimerEvent: {}
+[42.697563] (-) TimerEvent: {}
+[42.798010] (-) TimerEvent: {}
+[42.898471] (-) TimerEvent: {}
+[42.998919] (-) TimerEvent: {}
+[43.099364] (-) TimerEvent: {}
+[43.199839] (-) TimerEvent: {}
+[43.300237] (-) TimerEvent: {}
+[43.401699] (-) TimerEvent: {}
+[43.502225] (-) TimerEvent: {}
+[43.602683] (-) TimerEvent: {}
+[43.705653] (-) TimerEvent: {}
+[43.806089] (-) TimerEvent: {}
+[43.906546] (-) TimerEvent: {}
+[44.006970] (-) TimerEvent: {}
+[44.107395] (-) TimerEvent: {}
+[44.207791] (-) TimerEvent: {}
+[44.308211] (-) TimerEvent: {}
+[44.408617] (-) TimerEvent: {}
+[44.509018] (-) TimerEvent: {}
+[44.609305] (-) TimerEvent: {}
+[44.711655] (-) TimerEvent: {}
+[44.812094] (-) TimerEvent: {}
+[44.912493] (-) TimerEvent: {}
+[45.012916] (-) TimerEvent: {}
+[45.113346] (-) TimerEvent: {}
+[45.224504] (-) TimerEvent: {}
+[45.324949] (-) TimerEvent: {}
+[45.427714] (-) TimerEvent: {}
+[45.528276] (-) TimerEvent: {}
+[45.628832] (-) TimerEvent: {}
+[45.729274] (-) TimerEvent: {}
+[45.829721] (-) TimerEvent: {}
+[45.930155] (-) TimerEvent: {}
+[46.030572] (-) TimerEvent: {}
+[46.130991] (-) TimerEvent: {}
+[46.233660] (-) TimerEvent: {}
+[46.334074] (-) TimerEvent: {}
+[46.434505] (-) TimerEvent: {}
+[46.534978] (-) TimerEvent: {}
+[46.635427] (-) TimerEvent: {}
+[46.735841] (-) TimerEvent: {}
+[46.836133] (-) TimerEvent: {}
+[46.936569] (-) TimerEvent: {}
+[47.039463] (-) TimerEvent: {}
+[47.139857] (-) TimerEvent: {}
+[47.240279] (-) TimerEvent: {}
+[47.340716] (-) TimerEvent: {}
+[47.441138] (-) TimerEvent: {}
+[47.541594] (-) TimerEvent: {}
+[47.642014] (-) TimerEvent: {}
+[47.742449] (-) TimerEvent: {}
+[47.842913] (-) TimerEvent: {}
+[47.943501] (-) TimerEvent: {}
+[48.044686] (-) TimerEvent: {}
+[48.145188] (-) TimerEvent: {}
+[48.248507] (-) TimerEvent: {}
+[48.348930] (-) TimerEvent: {}
+[48.449433] (-) TimerEvent: {}
+[48.555484] (-) TimerEvent: {}
+[48.655775] (-) TimerEvent: {}
+[48.756222] (-) TimerEvent: {}
+[48.856690] (-) TimerEvent: {}
+[48.957127] (-) TimerEvent: {}
+[49.057600] (-) TimerEvent: {}
+[49.158072] (-) TimerEvent: {}
+[49.258551] (-) TimerEvent: {}
+[49.360475] (-) TimerEvent: {}
+[49.460874] (-) TimerEvent: {}
+[49.561299] (-) TimerEvent: {}
+[49.661738] (-) TimerEvent: {}
+[49.762159] (-) TimerEvent: {}
+[49.862615] (-) TimerEvent: {}
+[49.963028] (-) TimerEvent: {}
+[50.064676] (-) TimerEvent: {}
+[50.165034] (-) TimerEvent: {}
+[50.265330] (-) TimerEvent: {}
+[50.305407] (astra_camera) StdoutLine: {'line': b'[ 26%] Building CXX object CMakeFiles/astra_camera.dir/src/ob_camera_info.cpp.o\n'}
+[50.365478] (-) TimerEvent: {}
+[50.465877] (-) TimerEvent: {}
+[50.566269] (-) TimerEvent: {}
+[50.666674] (-) TimerEvent: {}
+[50.767071] (-) TimerEvent: {}
+[50.867484] (-) TimerEvent: {}
+[50.970472] (-) TimerEvent: {}
+[51.070916] (-) TimerEvent: {}
+[51.171462] (-) TimerEvent: {}
+[51.271943] (-) TimerEvent: {}
+[51.372431] (-) TimerEvent: {}
+[51.472708] (-) TimerEvent: {}
+[51.573114] (-) TimerEvent: {}
+[51.673649] (-) TimerEvent: {}
+[51.774184] (-) TimerEvent: {}
+[51.874593] (-) TimerEvent: {}
+[51.977643] (-) TimerEvent: {}
+[52.078084] (-) TimerEvent: {}
+[52.178580] (-) TimerEvent: {}
+[52.279080] (-) TimerEvent: {}
+[52.379530] (-) TimerEvent: {}
+[52.479962] (-) TimerEvent: {}
+[52.580491] (-) TimerEvent: {}
+[52.680959] (-) TimerEvent: {}
+[52.781448] (-) TimerEvent: {}
+[52.884482] (-) TimerEvent: {}
+[52.984963] (-) TimerEvent: {}
+[53.085481] (-) TimerEvent: {}
+[53.185912] (-) TimerEvent: {}
+[53.286309] (-) TimerEvent: {}
+[53.386707] (-) TimerEvent: {}
+[53.487088] (-) TimerEvent: {}
+[53.587479] (-) TimerEvent: {}
+[53.687916] (-) TimerEvent: {}
+[53.788412] (-) TimerEvent: {}
+[53.888830] (-) TimerEvent: {}
+[53.991652] (-) TimerEvent: {}
+[54.092152] (-) TimerEvent: {}
+[54.192718] (-) TimerEvent: {}
+[54.216803] (astra_camera) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/astra_camera.dir/src/ob_timer_filter.cpp.o\n'}
+[54.292858] (-) TimerEvent: {}
+[54.393251] (-) TimerEvent: {}
+[54.493651] (-) TimerEvent: {}
+[54.594384] (-) TimerEvent: {}
+[54.696644] (-) TimerEvent: {}
+[54.797078] (-) TimerEvent: {}
+[54.897536] (-) TimerEvent: {}
+[54.997920] (-) TimerEvent: {}
+[55.098397] (-) TimerEvent: {}
+[55.198824] (-) TimerEvent: {}
+[55.301497] (-) TimerEvent: {}
+[55.401951] (-) TimerEvent: {}
+[55.502389] (-) TimerEvent: {}
+[55.602844] (-) TimerEvent: {}
+[55.703322] (-) TimerEvent: {}
+[55.803863] (-) TimerEvent: {}
+[55.904310] (-) TimerEvent: {}
+[56.004773] (-) TimerEvent: {}
+[56.105217] (-) TimerEvent: {}
+[56.208663] (-) TimerEvent: {}
+[56.309098] (-) TimerEvent: {}
+[56.409533] (-) TimerEvent: {}
+[56.510008] (-) TimerEvent: {}
+[56.610474] (-) TimerEvent: {}
+[56.710929] (-) TimerEvent: {}
+[56.811427] (-) TimerEvent: {}
+[56.911851] (-) TimerEvent: {}
+[57.012395] (-) TimerEvent: {}
+[57.112822] (-) TimerEvent: {}
+[57.213228] (-) TimerEvent: {}
+[57.314639] (-) TimerEvent: {}
+[57.415080] (-) TimerEvent: {}
+[57.515562] (-) TimerEvent: {}
+[57.618487] (-) TimerEvent: {}
+[57.718937] (-) TimerEvent: {}
+[57.819437] (-) TimerEvent: {}
+[57.920027] (-) TimerEvent: {}
+[58.020502] (-) TimerEvent: {}
+[58.120894] (-) TimerEvent: {}
+[58.221271] (-) TimerEvent: {}
+[58.321702] (-) TimerEvent: {}
+[58.422129] (-) TimerEvent: {}
+[58.524497] (-) TimerEvent: {}
+[58.624996] (-) TimerEvent: {}
+[58.725572] (-) TimerEvent: {}
+[58.826007] (-) TimerEvent: {}
+[58.926414] (-) TimerEvent: {}
+[59.026842] (-) TimerEvent: {}
+[59.127313] (-) TimerEvent: {}
+[59.227781] (-) TimerEvent: {}
+[59.330679] (-) TimerEvent: {}
+[59.431142] (-) TimerEvent: {}
+[59.531595] (-) TimerEvent: {}
+[59.632023] (-) TimerEvent: {}
+[59.732470] (-) TimerEvent: {}
+[59.832983] (-) TimerEvent: {}
+[59.933449] (-) TimerEvent: {}
+[60.033852] (-) TimerEvent: {}
+[60.134267] (-) TimerEvent: {}
+[60.235643] (-) TimerEvent: {}
+[60.336065] (-) TimerEvent: {}
+[60.436475] (-) TimerEvent: {}
+[60.536872] (-) TimerEvent: {}
+[60.639677] (-) TimerEvent: {}
+[60.740181] (-) TimerEvent: {}
+[60.840631] (-) TimerEvent: {}
+[60.941071] (-) TimerEvent: {}
+[61.041540] (-) TimerEvent: {}
+[61.141988] (-) TimerEvent: {}
+[61.242454] (-) TimerEvent: {}
+[61.342937] (-) TimerEvent: {}
+[61.447594] (-) TimerEvent: {}
+[61.548476] (-) TimerEvent: {}
+[61.648900] (-) TimerEvent: {}
+[61.751676] (-) TimerEvent: {}
+[61.853668] (-) TimerEvent: {}
+[61.954127] (-) TimerEvent: {}
+[62.054646] (-) TimerEvent: {}
+[62.155146] (-) TimerEvent: {}
+[62.255491] (-) TimerEvent: {}
+[62.356658] (-) TimerEvent: {}
+[62.457045] (-) TimerEvent: {}
+[62.557448] (-) TimerEvent: {}
+[62.660615] (-) TimerEvent: {}
+[62.761011] (-) TimerEvent: {}
+[62.861405] (-) TimerEvent: {}
+[62.961770] (-) TimerEvent: {}
+[63.062205] (-) TimerEvent: {}
+[63.162594] (-) TimerEvent: {}
+[63.262860] (-) TimerEvent: {}
+[63.363296] (-) TimerEvent: {}
+[63.463690] (-) TimerEvent: {}
+[63.564178] (-) TimerEvent: {}
+[63.664476] (-) TimerEvent: {}
+[63.764110] (astra_camera) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/astra_camera.dir/src/ob_camera_node_factory.cpp.o\n'}
+[63.765107] (-) TimerEvent: {}
+[63.865452] (-) TimerEvent: {}
+[63.965719] (-) TimerEvent: {}
+[64.066174] (-) TimerEvent: {}
+[64.166726] (-) TimerEvent: {}
+[64.267119] (-) TimerEvent: {}
+[64.331564] (astra_camera) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/astra_camera.dir/src/ob_camera_node.cpp.o\n'}
+[64.369466] (-) TimerEvent: {}
+[64.469839] (-) TimerEvent: {}
+[64.570167] (-) TimerEvent: {}
+[64.670674] (-) TimerEvent: {}
+[64.771242] (-) TimerEvent: {}
+[64.871727] (-) TimerEvent: {}
+[64.972155] (-) TimerEvent: {}
+[65.072587] (-) TimerEvent: {}
+[65.175531] (-) TimerEvent: {}
+[65.276118] (-) TimerEvent: {}
+[65.382328] (-) TimerEvent: {}
+[65.486039] (-) TimerEvent: {}
+[65.588607] (-) TimerEvent: {}
+[65.689133] (-) TimerEvent: {}
+[65.789590] (-) TimerEvent: {}
+[65.890023] (-) TimerEvent: {}
+[65.992661] (-) TimerEvent: {}
+[66.093110] (-) TimerEvent: {}
+[66.193569] (-) TimerEvent: {}
+[66.293980] (-) TimerEvent: {}
+[66.394432] (-) TimerEvent: {}
+[66.501679] (-) TimerEvent: {}
+[66.627838] (-) TimerEvent: {}
+[66.728141] (-) TimerEvent: {}
+[66.831469] (-) TimerEvent: {}
+[66.931751] (-) TimerEvent: {}
+[67.032038] (-) TimerEvent: {}
+[67.132334] (-) TimerEvent: {}
+[67.232637] (-) TimerEvent: {}
+[67.332928] (-) TimerEvent: {}
+[67.433246] (-) TimerEvent: {}
+[67.533539] (-) TimerEvent: {}
+[67.633809] (-) TimerEvent: {}
+[67.734097] (-) TimerEvent: {}
+[67.834425] (-) TimerEvent: {}
+[67.934730] (-) TimerEvent: {}
+[68.037472] (-) TimerEvent: {}
+[68.137786] (-) TimerEvent: {}
+[68.238231] (-) TimerEvent: {}
+[68.338703] (-) TimerEvent: {}
+[68.439166] (-) TimerEvent: {}
+[68.539749] (-) TimerEvent: {}
+[68.640550] (-) TimerEvent: {}
+[68.740974] (-) TimerEvent: {}
+[68.843659] (-) TimerEvent: {}
+[68.944069] (-) TimerEvent: {}
+[69.044494] (-) TimerEvent: {}
+[69.144924] (-) TimerEvent: {}
+[69.245386] (-) TimerEvent: {}
+[69.345812] (-) TimerEvent: {}
+[69.446250] (-) TimerEvent: {}
+[69.546692] (-) TimerEvent: {}
+[69.647099] (-) TimerEvent: {}
+[69.748666] (-) TimerEvent: {}
+[69.849101] (-) TimerEvent: {}
+[69.949409] (-) TimerEvent: {}
+[70.049853] (-) TimerEvent: {}
+[70.152659] (-) TimerEvent: {}
+[70.253076] (-) TimerEvent: {}
+[70.353486] (-) TimerEvent: {}
+[70.453889] (-) TimerEvent: {}
+[70.554309] (-) TimerEvent: {}
+[70.654748] (-) TimerEvent: {}
+[70.755174] (-) TimerEvent: {}
+[70.855592] (-) TimerEvent: {}
+[70.956297] (-) TimerEvent: {}
+[71.058637] (-) TimerEvent: {}
+[71.159289] (-) TimerEvent: {}
+[71.259888] (-) TimerEvent: {}
+[71.360265] (-) TimerEvent: {}
+[71.460670] (-) TimerEvent: {}
+[71.561085] (-) TimerEvent: {}
+[71.661656] (-) TimerEvent: {}
+[71.762693] (-) TimerEvent: {}
+[71.863745] (-) TimerEvent: {}
+[71.964032] (-) TimerEvent: {}
+[72.066643] (-) TimerEvent: {}
+[72.167089] (-) TimerEvent: {}
+[72.267484] (-) TimerEvent: {}
+[72.367923] (-) TimerEvent: {}
+[72.468418] (-) TimerEvent: {}
+[72.568975] (-) TimerEvent: {}
+[72.669676] (-) TimerEvent: {}
+[72.772647] (-) TimerEvent: {}
+[72.873050] (-) TimerEvent: {}
+[72.973469] (-) TimerEvent: {}
+[73.073967] (-) TimerEvent: {}
+[73.174649] (-) TimerEvent: {}
+[73.275208] (-) TimerEvent: {}
+[73.375702] (-) TimerEvent: {}
+[73.476162] (-) TimerEvent: {}
+[73.576611] (-) TimerEvent: {}
+[73.679655] (-) TimerEvent: {}
+[73.780112] (-) TimerEvent: {}
+[73.880571] (-) TimerEvent: {}
+[73.981016] (-) TimerEvent: {}
+[74.081479] (-) TimerEvent: {}
+[74.181941] (-) TimerEvent: {}
+[74.282444] (-) TimerEvent: {}
+[74.382895] (-) TimerEvent: {}
+[74.483419] (-) TimerEvent: {}
+[74.584639] (-) TimerEvent: {}
+[74.685142] (-) TimerEvent: {}
+[74.785633] (-) TimerEvent: {}
+[74.888654] (-) TimerEvent: {}
+[74.989079] (-) TimerEvent: {}
+[75.089498] (-) TimerEvent: {}
+[75.189989] (-) TimerEvent: {}
+[75.290480] (-) TimerEvent: {}
+[75.390928] (-) TimerEvent: {}
+[75.491413] (-) TimerEvent: {}
+[75.591833] (-) TimerEvent: {}
+[75.692284] (-) TimerEvent: {}
+[75.794697] (-) TimerEvent: {}
+[75.895187] (-) TimerEvent: {}
+[75.995963] (-) TimerEvent: {}
+[76.097169] (-) TimerEvent: {}
+[76.200689] (-) TimerEvent: {}
+[76.301123] (-) TimerEvent: {}
+[76.401578] (-) TimerEvent: {}
+[76.502039] (-) TimerEvent: {}
+[76.602494] (-) TimerEvent: {}
+[76.702952] (-) TimerEvent: {}
+[76.806732] (-) TimerEvent: {}
+[76.907181] (-) TimerEvent: {}
+[77.007677] (-) TimerEvent: {}
+[77.108215] (-) TimerEvent: {}
+[77.208689] (-) TimerEvent: {}
+[77.309188] (-) TimerEvent: {}
+[77.411690] (-) TimerEvent: {}
+[77.512164] (-) TimerEvent: {}
+[77.612619] (-) TimerEvent: {}
+[77.713042] (-) TimerEvent: {}
+[77.813474] (-) TimerEvent: {}
+[77.913877] (-) TimerEvent: {}
+[78.014254] (-) TimerEvent: {}
+[78.117463] (-) TimerEvent: {}
+[78.217842] (-) TimerEvent: {}
+[78.318235] (-) TimerEvent: {}
+[78.418662] (-) TimerEvent: {}
+[78.519051] (-) TimerEvent: {}
+[78.619435] (-) TimerEvent: {}
+[78.719822] (-) TimerEvent: {}
+[78.820220] (-) TimerEvent: {}
+[78.920788] (-) TimerEvent: {}
+[79.021255] (-) TimerEvent: {}
+[79.121520] (-) TimerEvent: {}
+[79.221808] (-) TimerEvent: {}
+[79.323513] (-) TimerEvent: {}
+[79.423801] (-) TimerEvent: {}
+[79.524084] (-) TimerEvent: {}
+[79.624363] (-) TimerEvent: {}
+[79.659303] (astra_camera) StdoutLine: {'line': b'[ 47%] Building CXX object CMakeFiles/astra_camera.dir/src/ros_param_backend.cpp.o\n'}
+[79.727470] (-) TimerEvent: {}
+[79.827770] (-) TimerEvent: {}
+[79.928061] (-) TimerEvent: {}
+[80.028331] (-) TimerEvent: {}
+[80.128653] (-) TimerEvent: {}
+[80.228965] (-) TimerEvent: {}
+[80.329272] (-) TimerEvent: {}
+[80.429607] (-) TimerEvent: {}
+[80.529900] (-) TimerEvent: {}
+[80.630197] (-) TimerEvent: {}
+[80.730489] (-) TimerEvent: {}
+[80.833484] (-) TimerEvent: {}
+[80.933768] (-) TimerEvent: {}
+[81.034059] (-) TimerEvent: {}
+[81.134331] (-) TimerEvent: {}
+[81.234628] (-) TimerEvent: {}
+[81.334939] (-) TimerEvent: {}
+[81.435261] (-) TimerEvent: {}
+[81.535710] (-) TimerEvent: {}
+[81.636112] (-) TimerEvent: {}
+[81.736551] (-) TimerEvent: {}
+[81.839489] (-) TimerEvent: {}
+[81.939922] (-) TimerEvent: {}
+[82.040320] (-) TimerEvent: {}
+[82.140777] (-) TimerEvent: {}
+[82.241162] (-) TimerEvent: {}
+[82.341557] (-) TimerEvent: {}
+[82.441974] (-) TimerEvent: {}
+[82.542428] (-) TimerEvent: {}
+[82.642714] (-) TimerEvent: {}
+[82.743152] (-) TimerEvent: {}
+[82.845484] (-) TimerEvent: {}
+[82.945909] (-) TimerEvent: {}
+[83.046289] (-) TimerEvent: {}
+[83.146729] (-) TimerEvent: {}
+[83.247143] (-) TimerEvent: {}
+[83.347593] (-) TimerEvent: {}
+[83.448031] (-) TimerEvent: {}
+[83.548484] (-) TimerEvent: {}
+[83.648910] (-) TimerEvent: {}
+[83.751483] (-) TimerEvent: {}
+[83.851948] (-) TimerEvent: {}
+[83.952244] (-) TimerEvent: {}
+[84.052687] (-) TimerEvent: {}
+[84.153246] (-) TimerEvent: {}
+[84.256623] (-) TimerEvent: {}
+[84.357035] (-) TimerEvent: {}
+[84.457496] (-) TimerEvent: {}
+[84.557940] (-) TimerEvent: {}
+[84.658411] (-) TimerEvent: {}
+[84.758830] (-) TimerEvent: {}
+[84.859302] (-) TimerEvent: {}
+[84.959770] (-) TimerEvent: {}
+[85.060194] (-) TimerEvent: {}
+[85.160672] (-) TimerEvent: {}
+[85.261075] (-) TimerEvent: {}
+[85.362635] (-) TimerEvent: {}
+[85.462911] (-) TimerEvent: {}
+[85.563231] (-) TimerEvent: {}
+[85.663583] (-) TimerEvent: {}
+[85.766477] (-) TimerEvent: {}
+[85.867185] (-) TimerEvent: {}
+[85.967486] (-) TimerEvent: {}
+[86.067817] (-) TimerEvent: {}
+[86.168160] (-) TimerEvent: {}
+[86.269127] (-) TimerEvent: {}
+[86.369441] (-) TimerEvent: {}
+[86.469746] (-) TimerEvent: {}
+[86.570903] (-) TimerEvent: {}
+[86.671399] (-) TimerEvent: {}
+[86.774670] (-) TimerEvent: {}
+[86.875118] (-) TimerEvent: {}
+[86.975543] (-) TimerEvent: {}
+[87.075969] (-) TimerEvent: {}
+[87.176422] (-) TimerEvent: {}
+[87.276880] (-) TimerEvent: {}
+[87.377393] (-) TimerEvent: {}
+[87.477839] (-) TimerEvent: {}
+[87.578288] (-) TimerEvent: {}
+[87.678720] (-) TimerEvent: {}
+[87.781636] (-) TimerEvent: {}
+[87.882076] (-) TimerEvent: {}
+[87.982582] (-) TimerEvent: {}
+[88.083017] (-) TimerEvent: {}
+[88.183471] (-) TimerEvent: {}
+[88.283824] (-) TimerEvent: {}
+[88.327028] (astra_camera) StdoutLine: {'line': b'[ 52%] Building CXX object CMakeFiles/astra_camera.dir/src/ros_service.cpp.o\n'}
+[88.383946] (-) TimerEvent: {}
+[88.486477] (-) TimerEvent: {}
+[88.586762] (-) TimerEvent: {}
+[88.687043] (-) TimerEvent: {}
+[88.787357] (-) TimerEvent: {}
+[88.887703] (-) TimerEvent: {}
+[88.988167] (-) TimerEvent: {}
+[89.088637] (-) TimerEvent: {}
+[89.189071] (-) TimerEvent: {}
+[89.291486] (-) TimerEvent: {}
+[89.391902] (-) TimerEvent: {}
+[89.492317] (-) TimerEvent: {}
+[89.592751] (-) TimerEvent: {}
+[89.693189] (-) TimerEvent: {}
+[89.793629] (-) TimerEvent: {}
+[89.894080] (-) TimerEvent: {}
+[89.994554] (-) TimerEvent: {}
+[90.097703] (-) TimerEvent: {}
+[90.198144] (-) TimerEvent: {}
+[90.298601] (-) TimerEvent: {}
+[90.399030] (-) TimerEvent: {}
+[90.499503] (-) TimerEvent: {}
+[90.599967] (-) TimerEvent: {}
+[90.700435] (-) TimerEvent: {}
+[90.800871] (-) TimerEvent: {}
+[90.901360] (-) TimerEvent: {}
+[91.003493] (-) TimerEvent: {}
+[91.103949] (-) TimerEvent: {}
+[91.204363] (-) TimerEvent: {}
+[91.304799] (-) TimerEvent: {}
+[91.405226] (-) TimerEvent: {}
+[91.507011] (-) TimerEvent: {}
+[91.608451] (-) TimerEvent: {}
+[91.711478] (-) TimerEvent: {}
+[91.811920] (-) TimerEvent: {}
+[91.912652] (-) TimerEvent: {}
+[92.013131] (-) TimerEvent: {}
+[92.113547] (-) TimerEvent: {}
+[92.216216] (-) TimerEvent: {}
+[92.316718] (-) TimerEvent: {}
+[92.417175] (-) TimerEvent: {}
+[92.517638] (-) TimerEvent: {}
+[92.618064] (-) TimerEvent: {}
+[92.718482] (-) TimerEvent: {}
+[92.819638] (-) TimerEvent: {}
+[92.920086] (-) TimerEvent: {}
+[93.020488] (-) TimerEvent: {}
+[93.120742] (-) TimerEvent: {}
+[93.221017] (-) TimerEvent: {}
+[93.321319] (-) TimerEvent: {}
+[93.421644] (-) TimerEvent: {}
+[93.522005] (-) TimerEvent: {}
+[93.622417] (-) TimerEvent: {}
+[93.722707] (-) TimerEvent: {}
+[93.825427] (-) TimerEvent: {}
+[93.925818] (-) TimerEvent: {}
+[94.026186] (-) TimerEvent: {}
+[94.129211] (-) TimerEvent: {}
+[94.230653] (-) TimerEvent: {}
+[94.330967] (-) TimerEvent: {}
+[94.431291] (-) TimerEvent: {}
+[94.531622] (-) TimerEvent: {}
+[94.634496] (-) TimerEvent: {}
+[94.734812] (-) TimerEvent: {}
+[94.835152] (-) TimerEvent: {}
+[94.935555] (-) TimerEvent: {}
+[94.976461] (astra_camera) StdoutLine: {'line': b'[ 57%] Building CXX object CMakeFiles/astra_camera.dir/src/utils.cpp.o\n'}
+[95.035708] (-) TimerEvent: {}
+[95.136169] (-) TimerEvent: {}
+[95.236619] (-) TimerEvent: {}
+[95.337039] (-) TimerEvent: {}
+[95.437330] (-) TimerEvent: {}
+[95.540417] (-) TimerEvent: {}
+[95.641022] (-) TimerEvent: {}
+[95.741487] (-) TimerEvent: {}
+[95.841947] (-) TimerEvent: {}
+[95.943044] (-) TimerEvent: {}
+[96.044876] (-) TimerEvent: {}
+[96.146691] (-) TimerEvent: {}
+[96.247217] (-) TimerEvent: {}
+[96.347780] (-) TimerEvent: {}
+[96.448283] (-) TimerEvent: {}
+[96.550668] (-) TimerEvent: {}
+[96.651179] (-) TimerEvent: {}
+[96.751730] (-) TimerEvent: {}
+[96.852131] (-) TimerEvent: {}
+[96.952550] (-) TimerEvent: {}
+[97.052969] (-) TimerEvent: {}
+[97.153897] (-) TimerEvent: {}
+[97.255656] (-) TimerEvent: {}
+[97.356108] (-) TimerEvent: {}
+[97.456538] (-) TimerEvent: {}
+[97.557173] (-) TimerEvent: {}
+[97.657668] (-) TimerEvent: {}
+[97.760714] (-) TimerEvent: {}
+[97.861276] (-) TimerEvent: {}
+[97.961783] (-) TimerEvent: {}
+[98.062859] (-) TimerEvent: {}
+[98.163296] (-) TimerEvent: {}
+[98.263752] (-) TimerEvent: {}
+[98.364201] (-) TimerEvent: {}
+[98.464907] (-) TimerEvent: {}
+[98.565274] (-) TimerEvent: {}
+[98.666675] (-) TimerEvent: {}
+[98.767138] (-) TimerEvent: {}
+[98.868872] (-) TimerEvent: {}
+[98.969305] (-) TimerEvent: {}
+[99.070679] (-) TimerEvent: {}
+[99.172635] (-) TimerEvent: {}
+[99.273028] (-) TimerEvent: {}
+[99.373460] (-) TimerEvent: {}
+[99.473870] (-) TimerEvent: {}
+[99.574287] (-) TimerEvent: {}
+[99.674724] (-) TimerEvent: {}
+[99.776547] (-) TimerEvent: {}
+[99.876937] (-) TimerEvent: {}
+[99.977536] (-) TimerEvent: {}
+[100.077931] (-) TimerEvent: {}
+[100.178310] (-) TimerEvent: {}
+[100.278699] (-) TimerEvent: {}
+[100.379622] (-) TimerEvent: {}
+[100.479886] (-) TimerEvent: {}
+[100.581960] (-) TimerEvent: {}
+[100.682244] (-) TimerEvent: {}
+[100.782554] (-) TimerEvent: {}
+[100.882839] (-) TimerEvent: {}
+[100.983489] (-) TimerEvent: {}
+[101.086466] (-) TimerEvent: {}
+[101.186743] (-) TimerEvent: {}
+[101.287192] (-) TimerEvent: {}
+[101.387473] (-) TimerEvent: {}
+[101.487738] (-) TimerEvent: {}
+[101.588018] (-) TimerEvent: {}
+[101.737885] (-) TimerEvent: {}
+[101.838175] (-) TimerEvent: {}
+[101.938463] (-) TimerEvent: {}
+[102.041658] (-) TimerEvent: {}
+[102.142112] (-) TimerEvent: {}
+[102.242419] (-) TimerEvent: {}
+[102.342686] (-) TimerEvent: {}
+[102.442964] (-) TimerEvent: {}
+[102.543300] (-) TimerEvent: {}
+[102.646757] (-) TimerEvent: {}
+[102.747219] (-) TimerEvent: {}
+[102.847715] (-) TimerEvent: {}
+[102.948159] (-) TimerEvent: {}
+[103.048584] (-) TimerEvent: {}
+[103.149008] (-) TimerEvent: {}
+[103.249479] (-) TimerEvent: {}
+[103.349930] (-) TimerEvent: {}
+[103.450413] (-) TimerEvent: {}
+[103.552479] (-) TimerEvent: {}
+[103.652901] (-) TimerEvent: {}
+[103.753343] (-) TimerEvent: {}
+[103.853768] (-) TimerEvent: {}
+[103.954206] (-) TimerEvent: {}
+[104.054658] (-) TimerEvent: {}
+[104.155497] (-) TimerEvent: {}
+[104.255926] (-) TimerEvent: {}
+[104.358697] (-) TimerEvent: {}
+[104.459154] (-) TimerEvent: {}
+[104.559601] (-) TimerEvent: {}
+[104.660026] (-) TimerEvent: {}
+[104.760504] (-) TimerEvent: {}
+[104.860903] (-) TimerEvent: {}
+[104.961333] (-) TimerEvent: {}
+[105.061786] (-) TimerEvent: {}
+[105.163496] (-) TimerEvent: {}
+[105.263939] (-) TimerEvent: {}
+[105.364463] (-) TimerEvent: {}
+[105.464921] (-) TimerEvent: {}
+[105.565425] (-) TimerEvent: {}
+[105.667672] (-) TimerEvent: {}
+[105.768181] (-) TimerEvent: {}
+[105.868703] (-) TimerEvent: {}
+[105.969057] (-) TimerEvent: {}
+[106.069479] (-) TimerEvent: {}
+[106.169904] (-) TimerEvent: {}
+[106.272690] (-) TimerEvent: {}
+[106.373157] (-) TimerEvent: {}
+[106.473557] (-) TimerEvent: {}
+[106.573944] (-) TimerEvent: {}
+[106.683521] (-) TimerEvent: {}
+[106.783974] (-) TimerEvent: {}
+[106.788409] (astra_camera) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/astra_camera.dir/src/uvc_camera_driver.cpp.o\n'}
+[106.884144] (-) TimerEvent: {}
+[106.984592] (-) TimerEvent: {}
+[107.086482] (-) TimerEvent: {}
+[107.186811] (-) TimerEvent: {}
+[107.287173] (-) TimerEvent: {}
+[107.387615] (-) TimerEvent: {}
+[107.489603] (-) TimerEvent: {}
+[107.589989] (-) TimerEvent: {}
+[107.690452] (-) TimerEvent: {}
+[107.790850] (-) TimerEvent: {}
+[107.891141] (-) TimerEvent: {}
+[107.991465] (-) TimerEvent: {}
+[108.094523] (-) TimerEvent: {}
+[108.194855] (-) TimerEvent: {}
+[108.295152] (-) TimerEvent: {}
+[108.395440] (-) TimerEvent: {}
+[108.495707] (-) TimerEvent: {}
+[108.595983] (-) TimerEvent: {}
+[108.696271] (-) TimerEvent: {}
+[108.796584] (-) TimerEvent: {}
+[108.896889] (-) TimerEvent: {}
+[108.997495] (-) TimerEvent: {}
+[109.097792] (-) TimerEvent: {}
+[109.198067] (-) TimerEvent: {}
+[109.299540] (-) TimerEvent: {}
+[109.399942] (-) TimerEvent: {}
+[109.500220] (-) TimerEvent: {}
+[109.600474] (-) TimerEvent: {}
+[109.703462] (-) TimerEvent: {}
+[109.803718] (-) TimerEvent: {}
+[109.903982] (-) TimerEvent: {}
+[110.004256] (-) TimerEvent: {}
+[110.104521] (-) TimerEvent: {}
+[110.204806] (-) TimerEvent: {}
+[110.305436] (-) TimerEvent: {}
+[110.408668] (-) TimerEvent: {}
+[110.509077] (-) TimerEvent: {}
+[110.609481] (-) TimerEvent: {}
+[110.709892] (-) TimerEvent: {}
+[110.810418] (-) TimerEvent: {}
+[110.910798] (-) TimerEvent: {}
+[111.011173] (-) TimerEvent: {}
+[111.111562] (-) TimerEvent: {}
+[111.211923] (-) TimerEvent: {}
+[111.312310] (-) TimerEvent: {}
+[111.412686] (-) TimerEvent: {}
+[111.513346] (-) TimerEvent: {}
+[111.614268] (-) TimerEvent: {}
+[111.720890] (-) TimerEvent: {}
+[111.821293] (-) TimerEvent: {}
+[111.921755] (-) TimerEvent: {}
+[112.022122] (-) TimerEvent: {}
+[112.125652] (-) TimerEvent: {}
+[112.226070] (-) TimerEvent: {}
+[112.326464] (-) TimerEvent: {}
+[112.426847] (-) TimerEvent: {}
+[112.527265] (-) TimerEvent: {}
+[112.627673] (-) TimerEvent: {}
+[112.728169] (-) TimerEvent: {}
+[112.828559] (-) TimerEvent: {}
+[112.928934] (-) TimerEvent: {}
+[113.029324] (-) TimerEvent: {}
+[113.129722] (-) TimerEvent: {}
+[113.230124] (-) TimerEvent: {}
+[113.331505] (-) TimerEvent: {}
+[113.432040] (-) TimerEvent: {}
+[113.532350] (-) TimerEvent: {}
+[113.632857] (-) TimerEvent: {}
+[113.735258] (-) TimerEvent: {}
+[113.835657] (-) TimerEvent: {}
+[113.936026] (-) TimerEvent: {}
+[114.036434] (-) TimerEvent: {}
+[114.136797] (-) TimerEvent: {}
+[114.237180] (-) TimerEvent: {}
+[114.337557] (-) TimerEvent: {}
+[114.437925] (-) TimerEvent: {}
+[114.539317] (-) TimerEvent: {}
+[114.639697] (-) TimerEvent: {}
+[114.740073] (-) TimerEvent: {}
+[114.840465] (-) TimerEvent: {}
+[114.942568] (-) TimerEvent: {}
+[115.042863] (-) TimerEvent: {}
+[115.143142] (-) TimerEvent: {}
+[115.243457] (-) TimerEvent: {}
+[115.343731] (-) TimerEvent: {}
+[115.444020] (-) TimerEvent: {}
+[115.544316] (-) TimerEvent: {}
+[115.644612] (-) TimerEvent: {}
+[115.744899] (-) TimerEvent: {}
+[115.845184] (-) TimerEvent: {}
+[115.945465] (-) TimerEvent: {}
+[116.045751] (-) TimerEvent: {}
+[116.146049] (-) TimerEvent: {}
+[116.246355] (-) TimerEvent: {}
+[116.346669] (-) TimerEvent: {}
+[116.446966] (-) TimerEvent: {}
+[116.547205] (-) TimerEvent: {}
+[116.647761] (-) TimerEvent: {}
+[116.750531] (-) TimerEvent: {}
+[116.850899] (-) TimerEvent: {}
+[116.951316] (-) TimerEvent: {}
+[117.051732] (-) TimerEvent: {}
+[117.152210] (-) TimerEvent: {}
+[117.252596] (-) TimerEvent: {}
+[117.352969] (-) TimerEvent: {}
+[117.453335] (-) TimerEvent: {}
+[117.553718] (-) TimerEvent: {}
+[117.654502] (-) TimerEvent: {}
+[117.754790] (-) TimerEvent: {}
+[117.855081] (-) TimerEvent: {}
+[117.955442] (-) TimerEvent: {}
+[118.055752] (-) TimerEvent: {}
+[118.156042] (-) TimerEvent: {}
+[118.256341] (-) TimerEvent: {}
+[118.356648] (-) TimerEvent: {}
+[118.456937] (-) TimerEvent: {}
+[118.557207] (-) TimerEvent: {}
+[118.657605] (-) TimerEvent: {}
+[118.757941] (-) TimerEvent: {}
+[118.858234] (-) TimerEvent: {}
+[118.958547] (-) TimerEvent: {}
+[119.058839] (-) TimerEvent: {}
+[119.159156] (-) TimerEvent: {}
+[119.259459] (-) TimerEvent: {}
+[119.359741] (-) TimerEvent: {}
+[119.460046] (-) TimerEvent: {}
+[119.560361] (-) TimerEvent: {}
+[119.660670] (-) TimerEvent: {}
+[119.760963] (-) TimerEvent: {}
+[119.861255] (-) TimerEvent: {}
+[119.961555] (-) TimerEvent: {}
+[120.061833] (-) TimerEvent: {}
+[120.162353] (-) TimerEvent: {}
+[120.274000] (-) TimerEvent: {}
+[120.374447] (-) TimerEvent: {}
+[120.474752] (-) TimerEvent: {}
+[120.575108] (-) TimerEvent: {}
+[120.675437] (-) TimerEvent: {}
+[120.775752] (-) TimerEvent: {}
+[120.876068] (-) TimerEvent: {}
+[120.976349] (-) TimerEvent: {}
+[121.076651] (-) TimerEvent: {}
+[121.176947] (-) TimerEvent: {}
+[121.277255] (-) TimerEvent: {}
+[121.377587] (-) TimerEvent: {}
+[121.477845] (-) TimerEvent: {}
+[121.578215] (-) TimerEvent: {}
+[121.678456] (-) TimerEvent: {}
+[121.781485] (-) TimerEvent: {}
+[121.881763] (-) TimerEvent: {}
+[121.982026] (-) TimerEvent: {}
+[122.082335] (-) TimerEvent: {}
+[122.182642] (-) TimerEvent: {}
+[122.282892] (-) TimerEvent: {}
+[122.383146] (-) TimerEvent: {}
+[122.483400] (-) TimerEvent: {}
+[122.583655] (-) TimerEvent: {}
+[122.683992] (-) TimerEvent: {}
+[122.784384] (-) TimerEvent: {}
+[122.884635] (-) TimerEvent: {}
+[122.984888] (-) TimerEvent: {}
+[123.085141] (-) TimerEvent: {}
+[123.185398] (-) TimerEvent: {}
+[123.285652] (-) TimerEvent: {}
+[123.385903] (-) TimerEvent: {}
+[123.486155] (-) TimerEvent: {}
+[123.586423] (-) TimerEvent: {}
+[123.686661] (-) TimerEvent: {}
+[123.786901] (-) TimerEvent: {}
+[123.887158] (-) TimerEvent: {}
+[123.987424] (-) TimerEvent: {}
+[124.087670] (-) TimerEvent: {}
+[124.187922] (-) TimerEvent: {}
+[124.288168] (-) TimerEvent: {}
+[124.388428] (-) TimerEvent: {}
+[124.488667] (-) TimerEvent: {}
+[124.588915] (-) TimerEvent: {}
+[124.689166] (-) TimerEvent: {}
+[124.789420] (-) TimerEvent: {}
+[124.889693] (-) TimerEvent: {}
+[124.990021] (-) TimerEvent: {}
+[125.090343] (-) TimerEvent: {}
+[125.190650] (-) TimerEvent: {}
+[125.290942] (-) TimerEvent: {}
+[125.391253] (-) TimerEvent: {}
+[125.491640] (-) TimerEvent: {}
+[125.591950] (-) TimerEvent: {}
+[125.692266] (-) TimerEvent: {}
+[125.792594] (-) TimerEvent: {}
+[125.893673] (-) TimerEvent: {}
+[125.993948] (-) TimerEvent: {}
+[126.096640] (-) TimerEvent: {}
+[126.196929] (-) TimerEvent: {}
+[126.297342] (-) TimerEvent: {}
+[126.397752] (-) TimerEvent: {}
+[126.498039] (-) TimerEvent: {}
+[126.598346] (-) TimerEvent: {}
+[126.699534] (-) TimerEvent: {}
+[126.799822] (-) TimerEvent: {}
+[126.900101] (-) TimerEvent: {}
+[127.000391] (-) TimerEvent: {}
+[127.100682] (-) TimerEvent: {}
+[127.200963] (-) TimerEvent: {}
+[127.301332] (-) TimerEvent: {}
+[127.401979] (-) TimerEvent: {}
+[127.502664] (-) TimerEvent: {}
+[127.603473] (-) TimerEvent: {}
+[127.704043] (-) TimerEvent: {}
+[127.804576] (-) TimerEvent: {}
+[127.905076] (-) TimerEvent: {}
+[128.005443] (-) TimerEvent: {}
+[128.105782] (-) TimerEvent: {}
+[128.206131] (-) TimerEvent: {}
+[128.306998] (-) TimerEvent: {}
+[128.407311] (-) TimerEvent: {}
+[128.507609] (-) TimerEvent: {}
+[128.607881] (-) TimerEvent: {}
+[128.708157] (-) TimerEvent: {}
+[128.808446] (-) TimerEvent: {}
+[128.908700] (-) TimerEvent: {}
+[129.008950] (-) TimerEvent: {}
+[129.109208] (-) TimerEvent: {}
+[129.209450] (-) TimerEvent: {}
+[129.309696] (-) TimerEvent: {}
+[129.409955] (-) TimerEvent: {}
+[129.510478] (-) TimerEvent: {}
+[129.610791] (-) TimerEvent: {}
+[129.711110] (-) TimerEvent: {}
+[129.811415] (-) TimerEvent: {}
+[129.911693] (-) TimerEvent: {}
+[130.011970] (-) TimerEvent: {}
+[130.112294] (-) TimerEvent: {}
+[130.212591] (-) TimerEvent: {}
+[130.312846] (-) TimerEvent: {}
+[130.413083] (-) TimerEvent: {}
+[130.513341] (-) TimerEvent: {}
+[130.614482] (-) TimerEvent: {}
+[130.714759] (-) TimerEvent: {}
+[130.815056] (-) TimerEvent: {}
+[130.918063] (-) TimerEvent: {}
+[131.018338] (-) TimerEvent: {}
+[131.118608] (-) TimerEvent: {}
+[131.218917] (-) TimerEvent: {}
+[131.319215] (-) TimerEvent: {}
+[131.419477] (-) TimerEvent: {}
+[131.519740] (-) TimerEvent: {}
+[131.620033] (-) TimerEvent: {}
+[131.720319] (-) TimerEvent: {}
+[131.820633] (-) TimerEvent: {}
+[131.921008] (-) TimerEvent: {}
+[132.021268] (-) TimerEvent: {}
+[132.121521] (-) TimerEvent: {}
+[132.221809] (-) TimerEvent: {}
+[132.322116] (-) TimerEvent: {}
+[132.422361] (-) TimerEvent: {}
+[132.522661] (-) TimerEvent: {}
+[132.622945] (-) TimerEvent: {}
+[132.723208] (-) TimerEvent: {}
+[132.823477] (-) TimerEvent: {}
+[132.923777] (-) TimerEvent: {}
+[133.024051] (-) TimerEvent: {}
+[133.124298] (-) TimerEvent: {}
+[133.224577] (-) TimerEvent: {}
+[133.324869] (-) TimerEvent: {}
+[133.425237] (-) TimerEvent: {}
+[133.525761] (-) TimerEvent: {}
+[133.626111] (-) TimerEvent: {}
+[133.726361] (-) TimerEvent: {}
+[133.826644] (-) TimerEvent: {}
+[133.926923] (-) TimerEvent: {}
+[134.029518] (-) TimerEvent: {}
+[134.129922] (-) TimerEvent: {}
+[134.230246] (-) TimerEvent: {}
+[134.330490] (-) TimerEvent: {}
+[134.430735] (-) TimerEvent: {}
+[134.530993] (-) TimerEvent: {}
+[134.631239] (-) TimerEvent: {}
+[134.731463] (-) TimerEvent: {}
+[134.831707] (-) TimerEvent: {}
+[134.931948] (-) TimerEvent: {}
+[135.032195] (-) TimerEvent: {}
+[135.132442] (-) TimerEvent: {}
+[135.232676] (-) TimerEvent: {}
+[135.332905] (-) TimerEvent: {}
+[135.433164] (-) TimerEvent: {}
+[135.533415] (-) TimerEvent: {}
+[135.633645] (-) TimerEvent: {}
+[135.733878] (-) TimerEvent: {}
+[135.834120] (-) TimerEvent: {}
+[135.934379] (-) TimerEvent: {}
+[136.034606] (-) TimerEvent: {}
+[136.134834] (-) TimerEvent: {}
+[136.235050] (-) TimerEvent: {}
+[136.335272] (-) TimerEvent: {}
+[136.435457] (-) TimerEvent: {}
+[136.535693] (-) TimerEvent: {}
+[136.635943] (-) TimerEvent: {}
+[136.736194] (-) TimerEvent: {}
+[136.836457] (-) TimerEvent: {}
+[138.372363] (-) TimerEvent: {}
+[138.472723] (-) TimerEvent: {}
+[138.572987] (-) TimerEvent: {}
+[138.673263] (-) TimerEvent: {}
+[138.773535] (-) TimerEvent: {}
+[138.873858] (-) TimerEvent: {}
+[138.974178] (-) TimerEvent: {}
+[139.074490] (-) TimerEvent: {}
+[139.174799] (-) TimerEvent: {}
+[139.275124] (-) TimerEvent: {}
+[139.375410] (-) TimerEvent: {}
+[139.475666] (-) TimerEvent: {}
+[139.575940] (-) TimerEvent: {}
+[139.676206] (-) TimerEvent: {}
+[139.776464] (-) TimerEvent: {}
+[139.876717] (-) TimerEvent: {}
+[139.976996] (-) TimerEvent: {}
+[140.077498] (-) TimerEvent: {}
+[140.178085] (-) TimerEvent: {}
+[140.278686] (-) TimerEvent: {}
+[140.379452] (-) TimerEvent: {}
+[140.480051] (-) TimerEvent: {}
+[140.580559] (-) TimerEvent: {}
+[140.681052] (-) TimerEvent: {}
+[140.781467] (-) TimerEvent: {}
+[140.881741] (-) TimerEvent: {}
+[140.981999] (-) TimerEvent: {}
+[141.023619] (astra_camera) StdoutLine: {'line': b'[ 68%] Linking CXX shared library libastra_camera.so\n'}
+[141.082120] (-) TimerEvent: {}
+[141.182380] (-) TimerEvent: {}
+[141.282685] (-) TimerEvent: {}
+[141.383025] (-) TimerEvent: {}
+[141.483273] (-) TimerEvent: {}
+[141.583514] (-) TimerEvent: {}
+[141.683781] (-) TimerEvent: {}
+[141.784040] (-) TimerEvent: {}
+[142.163745] (-) TimerEvent: {}
+[142.264021] (-) TimerEvent: {}
+[142.364287] (-) TimerEvent: {}
+[142.464624] (-) TimerEvent: {}
+[142.564992] (-) TimerEvent: {}
+[142.665267] (-) TimerEvent: {}
+[142.765538] (-) TimerEvent: {}
+[142.865796] (-) TimerEvent: {}
+[142.966013] (-) TimerEvent: {}
+[143.066245] (-) TimerEvent: {}
+[143.166478] (-) TimerEvent: {}
+[143.266717] (-) TimerEvent: {}
+[143.367009] (-) TimerEvent: {}
+[143.467337] (-) TimerEvent: {}
+[143.567597] (-) TimerEvent: {}
+[143.667871] (-) TimerEvent: {}
+[143.768150] (-) TimerEvent: {}
+[143.868397] (-) TimerEvent: {}
+[143.968622] (-) TimerEvent: {}
+[144.068831] (-) TimerEvent: {}
+[144.169057] (-) TimerEvent: {}
+[144.182164] (astra_camera) StdoutLine: {'line': b'[ 68%] Built target astra_camera\n'}
+[144.222156] (astra_camera) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/astra_camera_node.dir/src/main.cpp.o\n'}
+[144.269175] (-) TimerEvent: {}
+[144.369418] (-) TimerEvent: {}
+[144.469665] (-) TimerEvent: {}
+[144.569903] (-) TimerEvent: {}
+[144.670145] (-) TimerEvent: {}
+[144.770403] (-) TimerEvent: {}
+[144.870643] (-) TimerEvent: {}
+[144.970899] (-) TimerEvent: {}
+[145.071157] (-) TimerEvent: {}
+[145.171551] (-) TimerEvent: {}
+[145.272409] (-) TimerEvent: {}
+[145.372689] (-) TimerEvent: {}
+[145.472969] (-) TimerEvent: {}
+[145.573216] (-) TimerEvent: {}
+[145.673462] (-) TimerEvent: {}
+[145.773737] (-) TimerEvent: {}
+[145.873979] (-) TimerEvent: {}
+[145.974229] (-) TimerEvent: {}
+[146.074475] (-) TimerEvent: {}
+[146.174715] (-) TimerEvent: {}
+[146.274960] (-) TimerEvent: {}
+[146.375205] (-) TimerEvent: {}
+[146.475461] (-) TimerEvent: {}
+[146.575689] (-) TimerEvent: {}
+[146.675917] (-) TimerEvent: {}
+[146.776159] (-) TimerEvent: {}
+[146.876411] (-) TimerEvent: {}
+[146.976656] (-) TimerEvent: {}
+[147.076895] (-) TimerEvent: {}
+[147.177127] (-) TimerEvent: {}
+[147.277434] (-) TimerEvent: {}
+[147.377763] (-) TimerEvent: {}
+[147.477995] (-) TimerEvent: {}
+[147.578232] (-) TimerEvent: {}
+[147.678480] (-) TimerEvent: {}
+[147.778738] (-) TimerEvent: {}
+[147.878983] (-) TimerEvent: {}
+[147.979218] (-) TimerEvent: {}
+[148.079464] (-) TimerEvent: {}
+[148.179697] (-) TimerEvent: {}
+[148.279951] (-) TimerEvent: {}
+[148.380189] (-) TimerEvent: {}
+[148.480448] (-) TimerEvent: {}
+[148.580685] (-) TimerEvent: {}
+[148.680930] (-) TimerEvent: {}
+[148.781180] (-) TimerEvent: {}
+[148.881440] (-) TimerEvent: {}
+[148.981694] (-) TimerEvent: {}
+[149.081932] (-) TimerEvent: {}
+[149.182164] (-) TimerEvent: {}
+[149.282428] (-) TimerEvent: {}
+[149.382686] (-) TimerEvent: {}
+[149.482943] (-) TimerEvent: {}
+[149.583205] (-) TimerEvent: {}
+[149.683467] (-) TimerEvent: {}
+[149.783717] (-) TimerEvent: {}
+[149.883964] (-) TimerEvent: {}
+[149.984201] (-) TimerEvent: {}
+[150.084450] (-) TimerEvent: {}
+[150.184693] (-) TimerEvent: {}
+[150.284939] (-) TimerEvent: {}
+[150.385190] (-) TimerEvent: {}
+[150.485440] (-) TimerEvent: {}
+[150.585682] (-) TimerEvent: {}
+[150.685917] (-) TimerEvent: {}
+[150.786164] (-) TimerEvent: {}
+[150.886420] (-) TimerEvent: {}
+[150.986652] (-) TimerEvent: {}
+[151.086886] (-) TimerEvent: {}
+[151.187111] (-) TimerEvent: {}
+[151.287336] (-) TimerEvent: {}
+[151.387575] (-) TimerEvent: {}
+[151.487806] (-) TimerEvent: {}
+[151.588039] (-) TimerEvent: {}
+[151.688265] (-) TimerEvent: {}
+[151.788448] (-) TimerEvent: {}
+[151.888689] (-) TimerEvent: {}
+[151.988912] (-) TimerEvent: {}
+[152.089145] (-) TimerEvent: {}
+[152.189390] (-) TimerEvent: {}
+[152.289622] (-) TimerEvent: {}
+[152.391534] (-) TimerEvent: {}
+[152.491920] (-) TimerEvent: {}
+[152.592288] (-) TimerEvent: {}
+[152.692536] (-) TimerEvent: {}
+[152.792784] (-) TimerEvent: {}
+[152.893013] (-) TimerEvent: {}
+[152.993246] (-) TimerEvent: {}
+[153.093475] (-) TimerEvent: {}
+[153.193708] (-) TimerEvent: {}
+[153.293944] (-) TimerEvent: {}
+[153.394176] (-) TimerEvent: {}
+[153.494416] (-) TimerEvent: {}
+[153.594643] (-) TimerEvent: {}
+[153.694876] (-) TimerEvent: {}
+[153.795107] (-) TimerEvent: {}
+[153.895341] (-) TimerEvent: {}
+[153.995582] (-) TimerEvent: {}
+[154.095820] (-) TimerEvent: {}
+[154.196073] (-) TimerEvent: {}
+[154.296307] (-) TimerEvent: {}
+[154.396555] (-) TimerEvent: {}
+[154.496789] (-) TimerEvent: {}
+[154.597024] (-) TimerEvent: {}
+[154.697254] (-) TimerEvent: {}
+[154.797444] (-) TimerEvent: {}
+[154.897672] (-) TimerEvent: {}
+[154.997892] (-) TimerEvent: {}
+[155.098111] (-) TimerEvent: {}
+[155.198328] (-) TimerEvent: {}
+[155.298556] (-) TimerEvent: {}
+[155.398775] (-) TimerEvent: {}
+[155.499006] (-) TimerEvent: {}
+[155.599236] (-) TimerEvent: {}
+[155.699471] (-) TimerEvent: {}
+[155.799708] (-) TimerEvent: {}
+[155.899938] (-) TimerEvent: {}
+[156.000176] (-) TimerEvent: {}
+[156.100453] (-) TimerEvent: {}
+[156.200716] (-) TimerEvent: {}
+[156.300955] (-) TimerEvent: {}
+[156.401186] (-) TimerEvent: {}
+[156.501422] (-) TimerEvent: {}
+[156.601647] (-) TimerEvent: {}
+[156.701869] (-) TimerEvent: {}
+[156.802097] (-) TimerEvent: {}
+[156.902348] (-) TimerEvent: {}
+[157.002607] (-) TimerEvent: {}
+[157.102830] (-) TimerEvent: {}
+[157.203051] (-) TimerEvent: {}
+[157.303279] (-) TimerEvent: {}
+[157.403515] (-) TimerEvent: {}
+[157.503743] (-) TimerEvent: {}
+[157.603972] (-) TimerEvent: {}
+[157.704199] (-) TimerEvent: {}
+[157.804430] (-) TimerEvent: {}
+[157.904659] (-) TimerEvent: {}
+[158.004886] (-) TimerEvent: {}
+[158.105111] (-) TimerEvent: {}
+[158.205338] (-) TimerEvent: {}
+[158.305578] (-) TimerEvent: {}
+[158.405802] (-) TimerEvent: {}
+[158.506027] (-) TimerEvent: {}
+[158.606280] (-) TimerEvent: {}
+[158.706520] (-) TimerEvent: {}
+[158.806747] (-) TimerEvent: {}
+[158.906978] (-) TimerEvent: {}
+[159.007217] (-) TimerEvent: {}
+[159.107448] (-) TimerEvent: {}
+[159.207676] (-) TimerEvent: {}
+[159.307905] (-) TimerEvent: {}
+[159.408134] (-) TimerEvent: {}
+[159.508518] (-) TimerEvent: {}
+[159.608769] (-) TimerEvent: {}
+[159.709005] (-) TimerEvent: {}
+[159.809238] (-) TimerEvent: {}
+[159.909469] (-) TimerEvent: {}
+[160.009707] (-) TimerEvent: {}
+[160.109937] (-) TimerEvent: {}
+[160.210171] (-) TimerEvent: {}
+[160.310424] (-) TimerEvent: {}
+[160.410673] (-) TimerEvent: {}
+[160.510930] (-) TimerEvent: {}
+[160.611157] (-) TimerEvent: {}
+[160.711403] (-) TimerEvent: {}
+[160.811622] (-) TimerEvent: {}
+[160.911849] (-) TimerEvent: {}
+[161.012124] (-) TimerEvent: {}
+[161.112431] (-) TimerEvent: {}
+[161.212676] (-) TimerEvent: {}
+[161.312923] (-) TimerEvent: {}
+[161.413169] (-) TimerEvent: {}
+[161.513428] (-) TimerEvent: {}
+[161.613668] (-) TimerEvent: {}
+[161.713917] (-) TimerEvent: {}
+[161.814235] (-) TimerEvent: {}
+[161.914571] (-) TimerEvent: {}
+[162.014806] (-) TimerEvent: {}
+[162.115041] (-) TimerEvent: {}
+[162.215295] (-) TimerEvent: {}
+[162.258719] (astra_camera) StdoutLine: {'line': b'[ 78%] Linking CXX executable astra_camera_node\n'}
+[162.315432] (-) TimerEvent: {}
+[162.415687] (-) TimerEvent: {}
+[162.515942] (-) TimerEvent: {}
+[162.616248] (-) TimerEvent: {}
+[162.716541] (-) TimerEvent: {}
+[162.816780] (-) TimerEvent: {}
+[162.917036] (-) TimerEvent: {}
+[163.017289] (-) TimerEvent: {}
+[163.117543] (-) TimerEvent: {}
+[163.218428] (-) TimerEvent: {}
+[163.318800] (-) TimerEvent: {}
+[163.419052] (-) TimerEvent: {}
+[163.519296] (-) TimerEvent: {}
+[163.619540] (-) TimerEvent: {}
+[163.719791] (-) TimerEvent: {}
+[163.820019] (-) TimerEvent: {}
+[163.920240] (-) TimerEvent: {}
+[164.020464] (-) TimerEvent: {}
+[164.120694] (-) TimerEvent: {}
+[164.220942] (-) TimerEvent: {}
+[164.321210] (-) TimerEvent: {}
+[164.421452] (-) TimerEvent: {}
+[164.521696] (-) TimerEvent: {}
+[164.621955] (-) TimerEvent: {}
+[164.722174] (-) TimerEvent: {}
+[164.741132] (astra_camera) StdoutLine: {'line': b'[ 78%] Built target astra_camera_node\n'}
+[164.778213] (astra_camera) StdoutLine: {'line': b'[ 84%] Building CXX object CMakeFiles/list_devices_node.dir/src/list_devices_node.cpp.o\n'}
+[164.778544] (astra_camera) StdoutLine: {'line': b'[ 89%] Building CXX object CMakeFiles/clean_shm_node.dir/src/clean_up_shm_node.cpp.o\n'}
+[164.822288] (-) TimerEvent: {}
+[164.922522] (-) TimerEvent: {}
+[165.022747] (-) TimerEvent: {}
+[165.122991] (-) TimerEvent: {}
+[165.223239] (-) TimerEvent: {}
+[165.323492] (-) TimerEvent: {}
+[165.423751] (-) TimerEvent: {}
+[165.524024] (-) TimerEvent: {}
+[165.560765] (astra_camera) StdoutLine: {'line': b'[ 94%] Linking CXX executable clean_shm_node\n'}
+[165.624168] (-) TimerEvent: {}
+[165.724521] (-) TimerEvent: {}
+[165.824776] (-) TimerEvent: {}
+[165.925046] (-) TimerEvent: {}
+[166.025309] (-) TimerEvent: {}
+[166.125581] (-) TimerEvent: {}
+[166.225851] (-) TimerEvent: {}
+[166.326109] (-) TimerEvent: {}
+[166.426381] (-) TimerEvent: {}
+[166.526637] (-) TimerEvent: {}
+[166.626888] (-) TimerEvent: {}
+[166.727163] (-) TimerEvent: {}
+[166.827485] (-) TimerEvent: {}
+[166.927775] (-) TimerEvent: {}
+[167.028053] (-) TimerEvent: {}
+[167.128317] (-) TimerEvent: {}
+[167.228593] (-) TimerEvent: {}
+[167.328848] (-) TimerEvent: {}
+[167.429101] (-) TimerEvent: {}
+[167.529387] (-) TimerEvent: {}
+[167.629637] (-) TimerEvent: {}
+[167.729891] (-) TimerEvent: {}
+[167.830139] (-) TimerEvent: {}
+[167.930405] (-) TimerEvent: {}
+[168.030658] (-) TimerEvent: {}
+[168.130914] (-) TimerEvent: {}
+[168.231168] (-) TimerEvent: {}
+[168.331436] (-) TimerEvent: {}
+[168.431691] (-) TimerEvent: {}
+[168.531949] (-) TimerEvent: {}
+[168.632208] (-) TimerEvent: {}
+[168.732462] (-) TimerEvent: {}
+[168.832725] (-) TimerEvent: {}
+[168.932988] (-) TimerEvent: {}
+[169.033236] (-) TimerEvent: {}
+[169.133479] (-) TimerEvent: {}
+[169.233724] (-) TimerEvent: {}
+[169.333988] (-) TimerEvent: {}
+[169.370024] (astra_camera) StdoutLine: {'line': b'[ 94%] Built target clean_shm_node\n'}
+[169.434114] (-) TimerEvent: {}
+[169.534390] (-) TimerEvent: {}
+[169.634624] (-) TimerEvent: {}
+[169.734857] (-) TimerEvent: {}
+[169.835103] (-) TimerEvent: {}
+[169.935354] (-) TimerEvent: {}
+[170.035996] (-) TimerEvent: {}
+[170.136252] (-) TimerEvent: {}
+[170.237982] (-) TimerEvent: {}
+[170.338295] (-) TimerEvent: {}
+[170.438547] (-) TimerEvent: {}
+[170.538784] (-) TimerEvent: {}
+[170.639026] (-) TimerEvent: {}
+[170.674755] (astra_camera) StdoutLine: {'line': b'[100%] Linking CXX executable list_devices_node\n'}
+[170.739155] (-) TimerEvent: {}
+[170.839434] (-) TimerEvent: {}
+[170.939715] (-) TimerEvent: {}
+[171.039999] (-) TimerEvent: {}
+[171.140253] (-) TimerEvent: {}
+[171.240567] (-) TimerEvent: {}
+[171.340899] (-) TimerEvent: {}
+[171.429780] (astra_camera) StdoutLine: {'line': b'[100%] Built target list_devices_node\n'}
+[171.441017] (-) TimerEvent: {}
+[171.450402] (astra_camera) CommandEnded: {'returncode': 0}
+[171.451266] (astra_camera) JobProgress: {'identifier': 'astra_camera', 'progress': 'install'}
+[171.451795] (astra_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/ros2_ws/build/astra_camera'], 'cwd': '/root/ros2_ws/build/astra_camera', 'env': OrderedDict([('HOSTNAME', 'kristo-desktop'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/root/ros2_ws/install/astra_camera_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble'), ('PWD', '/root/ros2_ws/build/astra_camera'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros2_ws/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/ros2_ws/install/astra_camera_msgs:/opt/ros/humble')]), 'shell': False}
+[171.465261] (astra_camera) StdoutLine: {'line': b'-- Install configuration: "Debug"\n'}
+[171.465964] (astra_camera) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[171.466725] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib/libastra_camera.so\n'}
+[171.482649] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib//libOpenNI2.so\n'}
+[171.498210] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/OniFile.ini\n'}
+[171.514093] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/libOniFile.so\n'}
+[171.529054] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/liborbbec.so\n'}
+[171.541098] (-) TimerEvent: {}
+[171.544339] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib//OpenNI2/Drivers/orbbec.ini\n'}
+[171.559802] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib/astra_camera//list_devices_node\n'}
+[171.574704] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib/astra_camera//clean_shm_node\n'}
+[171.590559] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/lib/astra_camera//astra_camera_node\n'}
+[171.607390] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/constants.h\n'}
+[171.623131] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/dynamic_params.h\n'}
+[171.639811] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/json.hpp\n'}
+[171.641165] (-) TimerEvent: {}
+[171.653912] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_camera_node.h\n'}
+[171.669665] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_camera_node_factory.h\n'}
+[171.685326] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_context.h\n'}
+[171.701809] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/ob_timer_filter.h\n'}
+[171.716963] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/depth_traits.h\n'}
+[171.732577] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_proc.h\n'}
+[171.741258] (-) TimerEvent: {}
+[171.747850] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyz.h\n'}
+[171.764023] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/point_cloud_proc/point_cloud_xyzrgb.h\n'}
+[171.826242] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/ros_param_backend.h\n'}
+[171.841384] (-) TimerEvent: {}
+[171.852701] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/types.h\n'}
+[171.869622] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/utils.h\n'}
+[171.884815] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/astra_camera/uvc_camera_driver.h\n'}
+[171.901481] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/magic_enum/magic_enum.hpp\n'}
+[171.917151] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/Android-Arm/OniPlatformAndroid-Arm.h\n'}
+[171.933915] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/Driver/OniDriverAPI.h\n'}
+[171.941462] (-) TimerEvent: {}
+[171.949420] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/Driver/OniDriverTypes.h\n'}
+[171.964437] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/KinectProperties.h\n'}
+[171.979628] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/Linux-Arm/OniPlatformLinux-Arm.h\n'}
+[171.995112] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/Linux-x86/OniPlatformLinux-x86.h\n'}
+[172.010314] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/MacOSX/OniPlatformMacOSX.h\n'}
+[172.025970] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniCAPI.h\n'}
+[172.041249] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniCEnums.h\n'}
+[172.041522] (-) TimerEvent: {}
+[172.056832] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniCProperties.h\n'}
+[172.071355] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniCTypes.h\n'}
+[172.087770] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniEnums.h\n'}
+[172.102838] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniPlatform.h\n'}
+[172.118239] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniProperties.h\n'}
+[172.133193] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniTest.h\n'}
+[172.141615] (-) TimerEvent: {}
+[172.148938] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OniVersion.h\n'}
+[172.166271] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/OpenNI.h\n'}
+[172.181212] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/PS1080.h\n'}
+[172.197504] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/PSLink.h\n'}
+[172.212651] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/PrimeSense.h\n'}
+[172.229365] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/SonixCamera.h\n'}
+[172.241716] (-) TimerEvent: {}
+[172.245108] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/include/openni2/util.h\n'}
+[172.261629] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/.gitkeep\n'}
+[172.277759] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astra.launch.xml\n'}
+[172.293849] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astra_pro.launch.xml\n'}
+[172.309556] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/astro_pro_plus.launch.xml\n'}
+[172.325503] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dc1.launch.xml\n'}
+[172.340823] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dcw.launch.xml\n'}
+[172.341795] (-) TimerEvent: {}
+[172.356273] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_dw.launch.xml\n'}
+[172.371081] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_pro.launch.xml\n'}
+[172.386699] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/dabai_u3.launch.xml\n'}
+[172.403969] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/deeyea.launch.xml\n'}
+[172.419403] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/embedded_s.launch.xml\n'}
+[172.435340] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/embedded_u3.launch.xml\n'}
+[172.441960] (-) TimerEvent: {}
+[172.451629] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini.launch.xml\n'}
+[172.466704] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini_e.launch.xml\n'}
+[172.482021] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/gemini_e_lite.launch.xml\n'}
+[172.499131] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/list_devices.launch.xml\n'}
+[172.514293] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_astra.launch.xml\n'}
+[172.529656] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_dabai_dcw.launch.xml\n'}
+[172.542061] (-) TimerEvent: {}
+[172.544523] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_dabai_pro.launch.xml\n'}
+[172.559714] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_deeyea.launch.xml\n'}
+[172.574678] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/multi_gemini.launch.xml\n'}
+[172.589804] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/stereo_s.launch.xml\n'}
+[172.605338] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera//launch/stereo_s_u3.launch.xml\n'}
+[172.620567] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/library_path.sh\n'}
+[172.635901] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/library_path.dsv\n'}
+[172.642151] (-) TimerEvent: {}
+[172.651979] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/package_run_dependencies/astra_camera\n'}
+[172.667594] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/parent_prefix_path/astra_camera\n'}
+[172.684006] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/ament_prefix_path.sh\n'}
+[172.699573] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/ament_prefix_path.dsv\n'}
+[172.716037] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/path.sh\n'}
+[172.731491] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/environment/path.dsv\n'}
+[172.742277] (-) TimerEvent: {}
+[172.746961] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.bash\n'}
+[172.762212] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.sh\n'}
+[172.777713] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.zsh\n'}
+[172.793077] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/local_setup.dsv\n'}
+[172.808266] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/package.dsv\n'}
+[172.825060] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/ament_index/resource_index/packages/astra_camera\n'}
+[172.840599] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[172.842337] (-) TimerEvent: {}
+[172.855712] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[172.872196] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[172.886864] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig.cmake\n'}
+[172.902076] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/cmake/astra_cameraConfig-version.cmake\n'}
+[172.917300] (astra_camera) StdoutLine: {'line': b'-- Symlinking: /root/ros2_ws/install/astra_camera/share/astra_camera/package.xml\n'}
+[172.936100] (astra_camera) CommandEnded: {'returncode': 0}
+[172.942418] (-) TimerEvent: {}
+[172.994190] (astra_camera) JobEnded: {'identifier': 'astra_camera', 'rc': 0}
+[172.995196] (-) EventReactorShutdown: {}

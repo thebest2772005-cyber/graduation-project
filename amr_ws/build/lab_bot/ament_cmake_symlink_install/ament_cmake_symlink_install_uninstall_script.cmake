@@ -1,7 +1,7 @@
 # generated from
 # ament_cmake_core/cmake/symlink_install/ament_cmake_symlink_install_uninstall_script.cmake.in
 
-set(install_manifest "/media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot/symlink_install_manifest.txt")
+set(install_manifest "/root/ros2_ws/build/lab_bot/symlink_install_manifest.txt")
 if(NOT EXISTS "${install_manifest}")
   message(FATAL_ERROR "Cannot find symlink install manifest: ${install_manifest}")
 endif()

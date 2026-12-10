@@ -1,1 +1,1 @@
-/media/giabao/HDD/HDD/DATN/Software/amr_ws/src/lab_bot/launch/nav_rl.launch.py
+/root/ros2_ws/src/lab_bot/launch/nav_rl.launch.py

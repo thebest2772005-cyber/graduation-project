@@ -1,0 +1,1 @@
+/root/ros2_ws/src/lab_bot/launch/depth_camera.launch.py

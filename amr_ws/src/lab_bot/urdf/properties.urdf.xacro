@@ -25,6 +25,5 @@
   <!-- CẢM BIẾN -->
   <xacro:property name="lidar_radius" value="0.04" />
   <xacro:property name="lidar_length" value="0.04" />
-  <xacro:property name="camera_size" value="0.03" />
 
 </robot>

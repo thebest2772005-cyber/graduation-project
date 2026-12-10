@@ -1,0 +1,14 @@
+{
+  "package_name": "astra_camera_msgs",
+  "non_idl_tuples": [
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:msg/DeviceInfo.msg",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:msg/Extrinsics.msg",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:msg/Metadata.msg",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/GetDeviceInfo.srv",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/GetCameraInfo.srv",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/GetCameraParams.srv",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/GetInt32.srv",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/GetString.srv",
+    "/root/ros2_ws/src/ros2_astra_camera/astra_camera_msgs:srv/SetInt32.srv"
+  ]
+}

@@ -1,0 +1,76 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/ros2_ws/build/lab_bot
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/Lidar.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/bringup.launch.cpython-310.pyc
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/nav_rl.launch.cpython-310.pyc
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/odom_publisher.cpython-310.pyc
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/__pycache__/sim.launch.cpython-310.pyc
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/bringup.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/cmd_vel_sender.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/mapping.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/nav_rl.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_publisher.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/odom_receive.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/sim.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/launch/slam_rl.launch.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params BK1.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/lab_params.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/rplidar.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_localization_params.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_params_rl.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_rl_params.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/config/slam_toolbox.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.pgm
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/NewLidar_edited.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.pgm
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/maps/simulation_map_save.yaml
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/base.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/gazebo.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/lab_robot.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/macros.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/materials.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/properties.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/sensors.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/urdf/wheels.urdf.xacro
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/emty.world
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office.world
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/lab_office_official.world
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/my_worlds/worlds/simulation_map.world
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/rviz/robot.rviz
+-- Symlinking: /root/ros2_ws/install/lab_bot/lib/lab_bot/odom_receiver.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/lib/lab_bot/cmd_vel_sender.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/lib/lab_bot/scan_filter.py
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/package_run_dependencies/lab_bot
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/parent_prefix_path/lab_bot
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.sh
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/ament_prefix_path.dsv
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.sh
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/environment/path.dsv
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.bash
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.sh
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.zsh
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/local_setup.dsv
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/package.dsv
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/ament_index/resource_index/packages/lab_bot
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig.cmake
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/cmake/lab_botConfig-version.cmake
+-- Symlinking: /root/ros2_ws/install/lab_bot/share/lab_bot/package.xml

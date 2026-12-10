@@ -10,6 +10,7 @@ from launch.substitutions import (
 )
 
 from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
 
 from ament_index_python.packages import get_package_share_directory
 
@@ -36,6 +37,12 @@ def generate_launch_description():
         "rplidar.yaml"
     )
 
+    # Bọc lệnh xacro thành chuỗi string tường minh để tránh lỗi YAML parse trên ROS 2 Humble
+    robot_description_content = ParameterValue(
+        Command(["xacro ", urdf_file]),
+        value_type=str
+    )
+
     ##########################################################
 
     return LaunchDescription([
@@ -53,12 +60,17 @@ def generate_launch_description():
             parameters=[
                 {
                     "use_sim_time": False,
-                    "robot_description": Command([
-                        "xacro ",
-                        urdf_file
-                    ])
+                    "robot_description": robot_description_content
                 }
             ]
+        ),
+
+        Node(
+            package="joint_state_publisher",
+            executable="joint_state_publisher",
+            name="joint_state_publisher",
+            output="screen",
+            parameters=[{"use_sim_time": False}]
         ),
 
         ######################################################
@@ -80,11 +92,11 @@ def generate_launch_description():
                 {
 
                     # "port": "/dev/mcu",
-                    "port": "/dev/stm32_odom",
+                    "port": "/dev/ttyUSB1",
                     "baudrate": 115200,
 
                     # MCU odometry increments are 0.1 m per metre.
-                    "position_scale": 10.0,
+                    "position_scale": 1.0,
 
                     "frame_id": "odom",
 
@@ -98,19 +110,15 @@ def generate_launch_description():
 
         ######################################################
         ##
-        ## CMD Sender
+        ## CMD Sender (Đã gộp chung vào odom_receiver.py vì dùng 1 cổng /dev/ttyUSB0)
         ##
         ######################################################
 
-        Node(
-
-            package="lab_bot",
-
-            executable="cmd_vel_sender.py",
-
-            output="screen"
-
-        ),
+        # Node(
+        #     package="lab_bot",
+        #     executable="cmd_vel_sender.py",
+        #     output="screen"
+        # ),
 
         ######################################################
         ##

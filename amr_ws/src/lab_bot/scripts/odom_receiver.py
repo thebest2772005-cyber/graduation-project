@@ -8,7 +8,7 @@ import rclpy
 from rclpy.node import Node
 
 from nav_msgs.msg import Odometry
-from geometry_msgs.msg import TransformStamped
+from geometry_msgs.msg import TransformStamped, Twist
 from tf2_ros import TransformBroadcaster
 from tf_transformations import quaternion_from_euler
 
@@ -27,7 +27,7 @@ class UartOdomReceiver(Node):
         ## PARAMETERS
         ###############################
 
-        self.declare_parameter("port", "/dev/mcu")
+        self.declare_parameter("port", "/dev/stm32")
         self.declare_parameter("baudrate", 115200)
         self.declare_parameter("frame_id", "odom")
         self.declare_parameter("child_frame_id", "base_link")
@@ -44,13 +44,23 @@ class UartOdomReceiver(Node):
             raise ValueError("position_scale must be greater than zero")
 
         ###############################
-        ## Publisher
+        ## Publisher & Subscriber
         ###############################
 
         self.odom_pub = self.create_publisher(
             Odometry,
             "/odom",
             20
+        )
+
+        self.current_linear = 0.0
+        self.current_angular = 0.0
+
+        self.cmd_sub = self.create_subscription(
+            Twist,
+            "/cmd_vel",
+            self.cmd_callback,
+            10
         )
 
         ###############################
@@ -70,13 +80,15 @@ class UartOdomReceiver(Node):
         self.last_time = self.get_clock().now()
 
         self.serial = None
+        self.odom_rx_count = 0
 
         self.connect_serial()
 
         ###############################
 
+        # Quét cổng Serial mỗi 5ms (200Hz) để bắt ngay gói Odom vừa gửi xong từ STM32
         self.timer = self.create_timer(
-            0.02,
+            0.005,
             self.read_serial
         )
 
@@ -207,6 +219,26 @@ class UartOdomReceiver(Node):
 
     ####################################################
 
+    def cmd_callback(self, msg: Twist):
+        self.current_linear = msg.linear.x
+        self.current_angular = msg.angular.z
+        self.get_logger().info(
+            f"RX /cmd_vel -> linear.x={self.current_linear:.2f}, angular.z={self.current_angular:.2f}"
+        )
+
+    def send_cmd_vel_frame(self):
+        if self.serial is None:
+            return
+        frame = bytearray()
+        frame.append(0xAA)
+        frame.extend(struct.pack("<f", self.current_linear))
+        frame.extend(struct.pack("<f", self.current_angular))
+        frame.append(0x0D)
+        self.serial.write(frame)
+        self.serial.flush()
+
+    ####################################################
+
     def read_serial(self):
         if self.serial is None:
             return
@@ -223,7 +255,7 @@ class UartOdomReceiver(Node):
 
                 frame = self.serial.read(13)
                 if len(frame) != 13:
-                    return
+                    break
 
                 if frame[12] != 0x0D:
                     self.serial.reset_input_buffer()
@@ -240,6 +272,14 @@ class UartOdomReceiver(Node):
 
                 last_x, last_y, last_theta = x, y, theta
                 frames_processed += 1
+                self.odom_rx_count += 1
+
+            # CHỈ gửi gói tốc độ xuống STM32 NGAY SAU KHI nhận được gói Odom từ STM32.
+            # Nhờ vậy:
+            # 1) Khi STM32 đang Reset / Calibrate MPU6050 (chưa gửi Odom), Pi 5 giữ im lặng -> không gây lỗi tràn ORE trên USART1.
+            # 2) Khi STM32 vừa gửi xong Odom, USART1 đang rảnh 18ms -> gửi cmd_vel xuống ngay lúc này sẽ không bao giờ đụng độ HAL_UART_Transmit!
+            if frames_processed > 0 and self.odom_rx_count > 10:
+                self.send_cmd_vel_frame()
 
             # Log NGOÀI vòng while — chỉ 1 lần mỗi lần callback chạy, có throttle
             if frames_processed > 0:
@@ -270,7 +310,13 @@ def main(args=None):
 
     finally:
         if node.serial is not None:
-            node.serial.close()
+            try:
+                stop_frame = bytearray([0xAA, 0, 0, 0, 0, 0, 0, 0, 0, 0x0D])
+                node.serial.write(stop_frame)
+                node.serial.flush()
+                node.serial.close()
+            except Exception:
+                pass
 
         node.destroy_node()
         rclpy.shutdown()

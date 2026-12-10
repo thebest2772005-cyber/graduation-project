@@ -1,0 +1,1 @@
+/root/ros2_ws/src/lab_bot/scripts/test_depth_cam.py

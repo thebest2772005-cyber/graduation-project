@@ -13,11 +13,14 @@ class CmdVelSender(Node):
     def __init__(self):
         super().__init__("cmd_vel_sender")
 
-        port = "/dev/stm32_cmd"
-        baud = 115200
+        self.declare_parameter("port", "/dev/stm32")
+        self.declare_parameter("baudrate", 115200)
+        port = self.get_parameter("port").value
+        baud = self.get_parameter("baudrate").value
 
         try:
             self.ser = serial.Serial(port, baud, timeout=0.01)
+            self.get_logger().info(f"Connected to STM32 on {port} ({baud} baud)")
         except Exception as e:
             self.get_logger().error(str(e))
             raise
@@ -43,6 +46,9 @@ class CmdVelSender(Node):
         # Cập nhật giá trị
         self.current_linear = msg.linear.x
         self.current_angular = msg.angular.z
+        self.get_logger().info(
+            f"RX /cmd_vel -> linear.x={self.current_linear:.2f}, angular.z={self.current_angular:.2f}"
+        )
 
     def send_uart_frame(self):
         # Đóng gói và gửi liên tục mỗi 20ms

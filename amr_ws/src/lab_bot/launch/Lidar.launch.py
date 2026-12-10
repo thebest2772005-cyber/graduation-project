@@ -14,7 +14,7 @@ def generate_launch_description():
 
         DeclareLaunchArgument(
             'serial_port',
-            default_value='/dev/ttyUSB1'
+            default_value='/dev/rplidar'
         ),
 
         DeclareLaunchArgument(

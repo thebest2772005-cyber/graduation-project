@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /media/giabao/HDD/HDD/DATN/Software/amr_ws/src/lab_bot
+CMAKE_SOURCE_DIR = /root/ros2_ws/src/lab_bot
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot
+CMAKE_BINARY_DIR = /root/ros2_ws/build/lab_bot
 
 # Utility rule file for lab_bot_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/lab_bot_uninstall.dir/compiler_depend.make
 include CMakeFiles/lab_bot_uninstall.dir/progress.make
 
 CMakeFiles/lab_bot_uninstall:
-	/usr/bin/cmake -P /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /root/ros2_ws/build/lab_bot/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 lab_bot_uninstall: CMakeFiles/lab_bot_uninstall
 lab_bot_uninstall: CMakeFiles/lab_bot_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/lab_bot_uninstall.dir/clean:
 .PHONY : CMakeFiles/lab_bot_uninstall.dir/clean
 
 CMakeFiles/lab_bot_uninstall.dir/depend:
-	cd /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /media/giabao/HDD/HDD/DATN/Software/amr_ws/src/lab_bot /media/giabao/HDD/HDD/DATN/Software/amr_ws/src/lab_bot /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot /media/giabao/HDD/HDD/DATN/Software/amr_ws/build/lab_bot/CMakeFiles/lab_bot_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /root/ros2_ws/build/lab_bot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /root/ros2_ws/src/lab_bot /root/ros2_ws/src/lab_bot /root/ros2_ws/build/lab_bot /root/ros2_ws/build/lab_bot /root/ros2_ws/build/lab_bot/CMakeFiles/lab_bot_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lab_bot_uninstall.dir/depend
 

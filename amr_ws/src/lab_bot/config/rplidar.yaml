@@ -5,7 +5,7 @@ rplidar_node:
     ## Serial
     ############################
     
-    serial_port: /dev/lidar
+    serial_port: /dev/ttyUSB0
     serial_baudrate: 115200
 
     ############################
@@ -18,7 +18,7 @@ rplidar_node:
 
     angle_compensate: true
 
-    scan_mode: Standard
+    scan_mode: Sensitivity
 
     ############################
     ## Scan

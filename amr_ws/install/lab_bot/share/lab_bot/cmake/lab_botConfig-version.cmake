@@ -1,1 +1,0 @@
-/root/ros2_ws/build/lab_bot/ament_cmake_core/lab_botConfig-version.cmake

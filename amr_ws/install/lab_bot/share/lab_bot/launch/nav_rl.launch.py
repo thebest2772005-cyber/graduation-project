@@ -1,1 +1,0 @@
-/root/ros2_ws/src/lab_bot/launch/nav_rl.launch.py

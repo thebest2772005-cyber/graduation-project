@@ -1,1 +1,0 @@
-/root/ros2_ws/src/lab_bot/launch/odom_receive.py

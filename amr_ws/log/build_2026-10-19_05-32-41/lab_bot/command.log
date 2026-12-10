@@ -1,6 +1,0 @@
-Invoking command in '/root/ros2_ws/build/lab_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/ros2_ws/src/lab_bot -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/lab_bot
-Invoked command in '/root/ros2_ws/build/lab_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/ros2_ws/src/lab_bot -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/lab_bot
-Invoking command in '/root/ros2_ws/build/lab_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/ros2_ws/build/lab_bot -- -j4 -l4
-Invoked command in '/root/ros2_ws/build/lab_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/ros2_ws/build/lab_bot -- -j4 -l4
-Invoking command in '/root/ros2_ws/build/lab_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/ros2_ws/build/lab_bot
-Invoked command in '/root/ros2_ws/build/lab_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/ros2_ws/build/lab_bot

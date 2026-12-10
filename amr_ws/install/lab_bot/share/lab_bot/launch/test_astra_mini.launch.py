@@ -1,1 +1,0 @@
-/root/ros2_ws/src/lab_bot/launch/test_astra_mini.launch.py

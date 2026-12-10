@@ -1,1 +1,0 @@
-/root/ros2_ws/src/lab_bot/scripts/cmd_vel_sender.py
